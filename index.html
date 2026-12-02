@@ -57,6 +57,19 @@
 })();
 </script>
 
+    <a class="tg-banner" id="hk-banner" href="catalog/order-hk-en.html">
+      <img src="images/hanukkah-hero.jpg" alt="" loading="lazy">
+      <span class="tg-txt"><small>Hanukkah pre-orders are open</small>
+        <b>Baked sufganiyot, boxes of 4</b>
+        <span>Pickup Dec 4, 6, 9 &amp; 11 · Order now →</span></span>
+    </a>
+<script>
+(function(){ // hides the Hanukkah banner after the last pickup day (New York time)
+  var d = new Date().toLocaleDateString('en-CA', { timeZone: 'America/New_York' });
+  if (d > '2026-12-11') { var b = document.getElementById('hk-banner'); if (b) b.remove(); }
+})();
+</script>
+
     <section class="schedule" aria-labelledby="sched-h">
       <h2 id="sched-h">Bake Schedule</h2>
       <ul>

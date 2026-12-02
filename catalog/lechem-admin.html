@@ -735,8 +735,8 @@ function showToast(msg, isError) {
 // ════════════════════════════════════════════════════════════
 // v10 — לוח ימי אפייה (Bake Calendar)
 // ════════════════════════════════════════════════════════════
-const LINE_ICONS  = { sourdough: '🍞', fall: '🍂', challah: '🕯️', thanksgiving: '🦃' };
-const LINE_SHEETS = { sourdough: 'stock', fall: 'FallStock', challah: 'HalaStock', thanksgiving: 'TGStock' };
+const LINE_ICONS  = { sourdough: '🍞', fall: '🍂', challah: '🕯️', thanksgiving: '🦃', hanukkah: '🍩' };
+const LINE_SHEETS = { sourdough: 'stock', fall: 'FallStock', challah: 'HalaStock', thanksgiving: 'TGStock', hanukkah: 'HanukkahStock' };
 let adminKey = '';
 let calData = null;
 
@@ -763,7 +763,7 @@ async function loadCalendar() {
 
 function renderCalendar() {
   const box = document.getElementById('calendar-lines');
-  const order = ['thanksgiving', 'sourdough', 'challah', 'fall'];
+  const order = ['hanukkah', 'sourdough', 'challah', 'fall', 'thanksgiving'];
   box.innerHTML = order.filter(k => calData.lines[k]).map(k => renderLine(calData.lines[k])).join('');
   document.getElementById('cal-updated').textContent = 'עודכן: ' + new Date().toLocaleTimeString('he-IL', { hour: '2-digit', minute: '2-digit' });
 }
@@ -814,8 +814,18 @@ function renderLine(L) {
 function renderEventLine(L) {
   const days = L.days || [];
   if (!days.length) return `<div class="section"><div class="section-title">${LINE_ICONS[L.key]} ${esc(L.nameHe)}</div><p>ההזמנות לאירוע הסתיימו.</p></div>`;
+  const ak = L.key + '-all', anyOpen = days.some(d => d.open);
   return `<div class="section cal-line" id="line-${L.key}">
     <div class="section-title">${LINE_ICONS[L.key]} ${esc(L.nameHe)}</div>
+    <div class="cal-head"><div class="cal-cutoff">${anyOpen ? 'הטופס פתוח להזמנות' : '<b>הטופס סגור — כל הימים סגורים</b>'}</div>
+      <div class="cal-actions">${anyOpen ? `<button class="close-btn" onclick="toggleClosePanel('${ak}')">סגור את כל הטופס</button>`
+                                        : `<button class="open-btn" onclick="setEventAllClosed('${L.key}', false)">פתח את כל הימים</button>`}</div></div>
+    <div class="msg-panel" id="close-${ak}">
+      <label>הודעה ללקוחות בעברית (לא חובה)</label><textarea id="close-he-${ak}" placeholder="ההזמנות סגורות — תודה לכולם!"></textarea>
+      <label>Message in English (optional)</label><textarea id="close-en-${ak}" placeholder="Orders are closed — thank you all!"></textarea>
+      <p class="cal-hint">כל הימים ייסגרו, והלקוחות יראו את ההודעה במקום הטופס.</p>
+      <button class="apply-btn" onclick="setEventAllClosed('${L.key}', true)">אשר סגירה של כל הטופס</button>
+    </div>
     ${days.map(d => {
       const k = L.key + '-' + d.date;
       const sum = d.info ? d.info.rows.reduce((a, r) => a + r.ordered, 0) : 0;
@@ -830,7 +840,7 @@ function renderEventLine(L) {
         <div class="msg-panel" id="close-${k}">
           <label>הודעה ללקוחות בעברית (לא חובה)</label><textarea id="close-he-${k}" placeholder="אזל — תודה לכולם!"></textarea>
           <label>Message in English (optional)</label><textarea id="close-en-${k}" placeholder="Sold out — thank you all!"></textarea>
-          <p class="cal-hint">היום השני נשאר פתוח.</p>
+          <p class="cal-hint">שאר הימים נשארים פתוחים.</p>
           <button class="apply-btn" onclick="setDayClosed('${L.key}','${d.date}',true,'${k}')">אשר סגירה</button>
         </div>
         ${renderDay(L.key, d.info, 'ev' + d.date.slice(-2))}
@@ -902,6 +912,24 @@ function setDayClosed(line, date, closed, panelKey) {
   const msgHe = closed ? (document.getElementById('close-he-' + pk)?.value.trim() || '') : '';
   const msgEn = closed ? (document.getElementById('close-en-' + pk)?.value.trim() || '') : '';
   run({ action: 'setDayClosed', line, date, closed: String(closed), msgHe, msgEn }, closed ? '🔒 יום האפייה נסגר להזמנות' : '✓ יום האפייה נפתח מחדש');
+}
+// v14: סגירה / פתיחה של כל ימי האירוע בבת אחת (סגירה ידנית של כל הטופס)
+async function setEventAllClosed(line, closed) {
+  const L = calData && calData.lines[line]; if (!L) return;
+  const days = (L.days || []).filter(d => closed ? d.open : !d.open);
+  if (!days.length) return;
+  if (closed && !confirm('לסגור את כל הטופס? הלקוחות לא יוכלו להזמין באף יום.')) return;
+  const k = line + '-all';
+  const msgHe = closed ? (document.getElementById('close-he-' + k)?.value.trim() || '') : '';
+  const msgEn = closed ? (document.getElementById('close-en-' + k)?.value.trim() || '') : '';
+  try {
+    for (const d of days) {
+      const r = await api({ action: 'setDayClosed', line, date: d.date, closed: String(closed), msgHe, msgEn });
+      if (!r.success) throw new Error(r.error);
+    }
+    showToast(closed ? '🔒 כל הטופס נסגר להזמנות' : '✓ כל הימים נפתחו מחדש');
+  } catch (e) { showToast('שגיאה: ' + e.message, true); }
+  await loadCalendar();
 }
 function skipDay(line, date, label) {
   if (!confirm(`לדלג על ${label}? הטופס יעבור ליום האפייה הבא.`)) return;

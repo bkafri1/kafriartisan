@@ -56,6 +56,19 @@
 })();
 </script>
 
+    <a class="tg-banner" id="hk-banner" href="../catalog/order-hk-he.html">
+      <img src="../images/hanukkah-hero.jpg" alt="" loading="lazy">
+      <span class="tg-txt"><small>ההזמנות לחנוכה פתוחות</small>
+        <b>סופגניות אפויות בקופסה של 4</b>
+        <span>איסוף 4, 6, 9 ו-11 בדצמבר · להזמנה ←</span></span>
+    </a>
+<script>
+(function(){ // hides the Hanukkah banner after the last pickup day (New York time)
+  var d = new Date().toLocaleDateString('en-CA', { timeZone: 'America/New_York' });
+  if (d > '2026-12-11') { var b = document.getElementById('hk-banner'); if (b) b.remove(); }
+})();
+</script>
+
     <section class="schedule" aria-labelledby="sched-h">
       <h2 id="sched-h">ימי אפייה</h2>
       <ul>
