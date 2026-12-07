@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kafri Artisan Breads — Wednesday Collection</title>
+<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cream:#FBF4E8;--brown:#4A2E1F;--accent:#B9622A;--accent-l:#E6BE8A;
+  --accent-h:#9A4E1E;--mustard:#C9932E;--txt:#2E1C10;--txt2:#7A5A40;--border:#E3D2BC;
+  --bg:rgba(255,252,246,.94);--warm:#FBEEDC;--green:#2E7D32;--green-bg:#E8F5E9;
+  --red:#B03A2E;--red-bg:#FDEDEC;
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+html{background:var(--cream);}
+body{font-family:'Frank Ruhl Libre', serif;color:var(--txt);min-height:100vh;direction:ltr;position:relative;background:radial-gradient(ellipse at 15% 40%,rgba(217,164,65,.10),transparent 55%),radial-gradient(ellipse at 85% 75%,rgba(185,98,42,.08),transparent 55%),var(--cream);background-attachment:fixed;}
+/* HERO — כחול לילה חורפי בצבעי המותג */
+.header{position:relative;z-index:0;color:#fff;text-align:center;padding:64px 20px 70px;text-shadow:0 2px 10px rgba(0,0,0,.25);
+  background:radial-gradient(ellipse at 18% 15%,rgba(201,118,60,.30),transparent 55%),radial-gradient(ellipse at 88% 95%,rgba(245,239,227,.14),transparent 50%),linear-gradient(160deg,#1B3A5B 0%,#15314D 55%,#0E2236 100%);}
+.header::before{content:'';position:absolute;inset:0;z-index:-1;background-image:radial-gradient(rgba(255,255,255,.09) 1px,transparent 1.6px);background-size:22px 22px;}
+@media(min-width:700px){.header{padding:90px 20px 96px;}}
+/* פתיתי שלג — נופלים מאחורי הכרטיסים */
+.leaves{position:fixed;inset:0;z-index:1;pointer-events:none;overflow:hidden;}
+.leaf{position:absolute;top:-40px;opacity:.7;animation:fall linear infinite;}
+.leaf svg{display:block;width:100%;height:100%;animation:sway ease-in-out infinite alternate;}
+@keyframes fall{to{transform:translateY(115vh);}}
+@keyframes sway{from{transform:translateX(-14px) rotate(-30deg);}to{transform:translateX(14px) rotate(30deg);}}
+@media(prefers-reduced-motion:reduce){.leaves{display:none;}}
+.lang-link{display:inline-block;margin-top:14px;font-size:13px;color:rgba(255,255,255,.85);text-decoration:none;border-bottom:1px solid rgba(255,255,255,.4);}
+.lang-link:hover{color:#fff;}
+.header h1{font-size:36px;font-weight:900;line-height:1.1;margin-bottom:4px;}
+.header h2{font-size:22px;font-weight:500;color:#F6D9A8;margin-bottom:10px;}
+.tagline{font-size:14px;opacity:.92;font-weight:300;line-height:1.6;max-width:420px;margin:0 auto 16px;}
+.bake-badge{display:inline-block;background:var(--accent);color:#fff;border-radius:22px;padding:7px 20px;font-size:14px;font-weight:700;box-shadow:0 4px 14px rgba(0,0,0,.25);text-shadow:none;}
+.bake-note{display:block;font-size:12px;margin-top:8px;opacity:.85;}
+.main{position:relative;z-index:2;max-width:680px;margin:-38px auto 0;padding:0 16px 40px;}
+.section{position:relative;overflow:hidden;background:#FFFCF7;border-radius:18px;border:1px solid var(--border);padding:22px;margin-bottom:16px;box-shadow:0 6px 22px rgba(74,46,31,.10);animation:fi .3s ease;}
+.section::after{content:'';position:absolute;right:-10px;top:-10px;width:62px;height:62px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cg stroke='%231B3A5B' stroke-width='1.4' stroke-linecap='round' fill='none'%3E%3Cpath d='M12 2v20M3.3 7l17.4 10M3.3 17L20.7 7'/%3E%3Cpath d='M12 5.5l-2.2-2.2M12 5.5l2.2-2.2M12 18.5l-2.2 2.2M12 18.5l2.2 2.2'/%3E%3C/g%3E%3C/svg%3E") center/contain no-repeat;opacity:.16;transform:rotate(-25deg);pointer-events:none;}
+.section:nth-of-type(even)::after{transform:rotate(155deg);left:auto;right:-6px;filter:hue-rotate(18deg) saturate(.8);}
+@keyframes fi{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+.stitle{font-size:17px;font-weight:700;color:var(--brown);margin-bottom:14px;padding-bottom:10px;border-bottom:1px solid var(--border);display:flex;align-items:center;gap:8px;}
+/* PRODUCT */
+.pacc{border-bottom:1px dashed var(--border);}
+.pacc:last-child{border-bottom:none;}
+.pmain{display:flex;align-items:flex-start;padding:14px 0;gap:10px;}
+.pacc:first-child .pmain{padding-top:0;}
+.picon{font-size:26px;line-height:1;flex-shrink:0;margin-top:2px;}
+.pinfo{flex:1;min-width:0;}
+.pname{font-size:16px;font-weight:700;color:var(--txt);margin-bottom:3px;line-height:1.3;}
+.pbadge{display:inline-block;font-size:10px;padding:2px 8px;border-radius:9px;background:var(--warm);color:var(--accent);border:1px solid var(--accent-l);font-weight:700;}
+.pdesc{font-size:13px;color:var(--txt2);line-height:1.6;margin-top:6px;}
+.pside{display:flex;flex-direction:column;align-items:center;gap:6px;flex-shrink:0;}
+.pprice{font-size:16px;font-weight:700;color:var(--accent);white-space:nowrap;}
+.qty{display:flex;align-items:center;border:1px solid var(--border);border-radius:22px;overflow:hidden;background:#fff;}
+.qbtn{width:34px;height:34px;background:none;border:none;cursor:pointer;font-size:18px;color:var(--accent);display:flex;align-items:center;justify-content:center;transition:background .15s;font-family:inherit;}
+.qbtn:hover{background:var(--warm);}
+.qbtn:disabled{opacity:.3;cursor:not-allowed;}
+.qnum{min-width:26px;text-align:center;font-size:15px;font-weight:700;color:var(--txt);}
+.unavail{font-size:11px;color:var(--red);font-weight:700;margin-left:4px;}
+.soldout .pname{opacity:.45;text-decoration:line-through;}
+.remain{font-size:11px;color:var(--txt2);margin-top:4px;}
+/* COOKIE */
+.cookie-desc{font-size:13px;color:var(--txt2);line-height:1.6;margin-bottom:6px;padding:10px 12px;background:var(--warm);border-radius:10px 0 0 10px;border-left:3px solid var(--mustard);}
+.cookie-row .pmain{align-items:center;}
+.cookie-row .pname{font-size:15px;font-weight:600;}
+/* FIELDS */
+.fg{display:flex;flex-direction:column;gap:12px;}
+.fr{display:grid;grid-template-columns:1fr 1fr;gap:10px;}
+@media(max-width:460px){.fr{grid-template-columns:1fr;}}
+.fi2{display:flex;flex-direction:column;gap:4px;}
+.fi2 label{font-size:12px;font-weight:600;color:var(--txt2);}
+.fi2 input,.fi2 textarea{width:100%;padding:10px 13px;border:1px solid var(--border);border-radius:9px;font-size:15px;font-family:inherit;color:var(--txt);background:#fff;outline:none;transition:border-color .2s,box-shadow .2s;-webkit-appearance:none;}
+.fi2 input:focus,.fi2 textarea:focus{border-color:var(--accent);box-shadow:0 0 0 3px rgba(185,98,42,.14);}
+.fi2 textarea{resize:vertical;min-height:68px;line-height:1.5;}
+/* RADIO */
+.rg{display:flex;flex-direction:column;gap:9px;}
+.ro{display:flex;align-items:flex-start;gap:9px;cursor:pointer;padding:11px 13px;border:1px solid var(--border);border-radius:9px;background:#fff;transition:border-color .2s,background .2s,opacity .2s;}
+.ro:hover{border-color:var(--accent-l);background:var(--warm);}
+.ro.sel{border-color:var(--accent);background:var(--warm);}
+.ro.disabled{opacity:.5;cursor:not-allowed;}
+.ro.disabled:hover{border-color:var(--border);background:#fff;}
+.ro input{width:17px;height:17px;flex-shrink:0;margin-top:2px;accent-color:var(--accent);}
+.rl{font-size:14px;line-height:1.4;}
+.rl .sub{font-size:12px;color:var(--txt2);margin-top:2px;}
+.del-hint{font-size:12px;color:var(--accent);font-weight:700;margin-top:3px;}
+/* TOGGLE */
+.tg{display:flex;gap:9px;flex-wrap:wrap;}
+.tb{flex:1;min-width:110px;padding:9px 14px;border:1px solid var(--border);border-radius:9px;background:#fff;cursor:pointer;font-size:13px;font-family:inherit;color:var(--txt2);text-align:center;transition:all .2s;}
+.tb:hover{border-color:var(--accent-l);}
+.tb.act{border-color:var(--accent);background:var(--warm);color:var(--accent);font-weight:700;}
+/* SUMMARY */
+.sumbox{background:var(--warm);border:1px solid var(--accent-l);border-radius:11px;padding:14px;margin-bottom:4px;}
+.sr{display:flex;justify-content:space-between;align-items:center;font-size:14px;padding:3px 0;}
+.sr.empty{color:var(--txt2);font-style:italic;font-size:13px;}
+.sdiv{border:none;border-top:1px solid var(--accent-l);margin:8px 0;}
+.stot{font-size:17px;font-weight:700;color:var(--brown);}
+/* COUPON */
+.coupon-box{margin-top:10px;}
+.coupon-row{display:flex;gap:8px;}
+.coupon-row input{flex:1;min-width:0;padding:9px 12px;border:1px solid var(--border);border-radius:9px;font-size:14px;font-family:inherit;color:var(--txt);background:#fff;outline:none;transition:border-color .2s,box-shadow .2s;}
+.coupon-row input:focus{border-color:var(--accent);box-shadow:0 0 0 3px rgba(185,98,42,.14);}
+.coupon-btn{padding:9px 16px;border-radius:9px;border:1px solid var(--accent);background:#fff;color:var(--accent);font-weight:700;font-size:13px;font-family:inherit;cursor:pointer;transition:all .2s;}
+.coupon-btn:hover{background:var(--warm);}
+.coupon-msg{font-size:12px;margin-top:6px;min-height:14px;color:var(--txt2);}
+.coupon-msg.err{color:var(--red);}
+.coupon-applied{display:flex;align-items:center;justify-content:space-between;gap:10px;background:var(--green-bg);border:1px solid #A5D6A7;border-radius:9px;padding:9px 12px;font-size:13px;color:var(--green);font-weight:700;}
+.coupon-applied button{background:none;border:none;color:var(--green);text-decoration:underline;cursor:pointer;font-size:12px;font-family:inherit;font-weight:400;}
+/* SUBMIT */
+.subbtn{width:100%;padding:16px;background:var(--accent);color:#fff;border:none;border-radius:12px;font-size:17px;font-weight:700;font-family:inherit;cursor:pointer;transition:background .2s,transform .1s;margin-top:6px;box-shadow:0 6px 20px rgba(30,15,5,.3);}
+.subbtn:hover{background:var(--accent-h);}
+.subbtn:active{transform:scale(.99);}
+.subbtn:disabled{background:#CDBBA5;cursor:not-allowed;color:#fff;box-shadow:none;}
+/* SAVED BANNER */
+.sbanner{display:none;align-items:center;gap:9px;background:var(--green-bg);border:1px solid #A5D6A7;border-radius:12px;padding:10px 14px;margin-bottom:14px;font-size:13px;color:var(--green);}
+.sbanner.show{display:flex;}
+/* CLOSED SCREEN */
+.closed-screen{display:none;z-index:2;text-align:center;padding:40px 24px;max-width:480px;margin:-38px auto 40px;}
+.closed-screen.show{display:block;}
+/* THANK YOU */
+.ty-screen{display:none;position:relative;z-index:2;max-width:680px;margin:-38px auto 0;padding:0 16px 40px;}
+.ty-screen.show{display:block;}
+.ty-icon{font-size:56px;margin-bottom:12px;}
+.ty-title{font-size:24px;font-weight:700;color:var(--brown);margin-bottom:8px;}
+.ty-sub{font-size:14px;color:var(--txt2);line-height:1.6;}
+.pay-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px;}
+@media(max-width:420px){.pay-grid{grid-template-columns:1fr;}}
+.pay-btn{display:flex;align-items:center;justify-content:center;gap:8px;padding:14px;border-radius:11px;border:1px solid var(--border);background:#fff;cursor:pointer;font-size:15px;font-weight:700;color:var(--txt);text-decoration:none;transition:all .2s;font-family:inherit;}
+.pay-btn:hover{border-color:var(--accent);background:var(--warm);}
+.pay-icon{font-size:22px;}
+.pay-note{font-size:11px;color:var(--txt2);text-align:center;margin-top:8px;}
+.neworder-btn{width:100%;padding:13px;background:#fff;border:1px solid var(--border);border-radius:11px;font-size:14px;font-weight:700;font-family:inherit;color:var(--txt2);cursor:pointer;transition:all .2s;}
+.neworder-btn:hover{border-color:var(--accent);color:var(--accent);}
+.footer{position:relative;z-index:2;text-align:center;font-size:12px;color:var(--txt2);padding:10px 16px 28px;}
+</style>
+</head>
+<body>
+<div class="leaves" id="leaves" aria-hidden="true"></div>
+
+<header class="header">
+  <div class="season">❄️ LIMITED EDITION · WEDNESDAYS ONLY ❄️</div>
+  <h1>Kafri Artisan Breads</h1>
+  <h2>The Wednesday Collection</h2>
+  <p class="tagline">Chestnut, caramelized onion, pumpkin seeds and ancient grains. Special breads for cold days, handmade with natural sourdough</p>
+  <div class="bake-badge" id="bake-badge">🔥 Baked on Wednesday</div>
+  <span class="bake-note" id="cutoff-note"></span>
+  <br>
+  <a class="lang-link" href="order-wed-he.html">← עברית</a>
+</header>
+
+<!-- CLOSED SCREEN -->
+<div class="closed-screen section" id="closed-screen">
+  <div style="font-size:52px;margin-bottom:14px;">❄️</div>
+  <h2 style="font-size:21px;font-weight:700;color:var(--brown);margin-bottom:10px;">Orders are currently closed</h2>
+  <p style="font-size:14px;color:var(--txt2);line-height:1.6;" id="closed-msg">Wednesday Collection orders are closed this week. We'll be back soon!</p>
+</div>
+
+<!-- THANK YOU SCREEN -->
+<div class="ty-screen" id="ty-screen">
+  <div class="section" style="text-align:center;padding:28px;">
+    <div class="ty-icon">🎉</div>
+    <div class="ty-title">Thank you for your order!</div>
+    <p class="ty-sub" id="ty-sub"></p>
+  </div>
+  <div class="section">
+    <div class="stitle">🧾 Order Summary</div>
+    <div class="sumbox" id="ty-summary"></div>
+  </div>
+  <div class="section">
+    <div class="stitle">💳 Payment</div>
+    <p style="font-size:13px;color:var(--txt2);margin-bottom:4px;">Please pay after we confirm your order:</p>
+    <div class="pay-grid">
+      <a class="pay-btn" href="https://venmo.com/code?user_id=4416788448151226881&created=1774894628" target="_blank" rel="noopener">
+        <span class="pay-icon">💜</span> Venmo
+      </a>
+      <button class="pay-btn" onclick="showZelle()">
+        <span class="pay-icon">💙</span> Zelle
+      </button>
+    </div>
+    <p class="pay-note">* Pay only after you receive our confirmation</p>
+  </div>
+  <button class="neworder-btn" onclick="resetForm()">Place a new order</button>
+</div>
+
+<!-- FORM -->
+<div id="form-wrap">
+<div class="main">
+
+  <div class="sbanner" id="sbanner">
+    <span>👋</span>
+    <span id="sbanner-txt"></span>
+    <button onclick="clearSaved()" style="margin-left:auto;background:none;border:none;cursor:pointer;font-size:12px;color:var(--txt2);text-decoration:underline;font-family:inherit;">Clear</button>
+  </div>
+
+  <div class="section">
+    <div class="stitle">🍞 Wednesday Breads</div>
+    <div id="breads-list"></div>
+  </div>
+
+  <div class="section">
+    <div class="stitle">🍪 Something Sweet</div>
+    <p class="cookie-desc">Tahini, dark chocolate, oats and brown sugar, finished with flaky sea salt. Big and chewy.</p>
+    <div id="cookies-list"></div>
+  </div>
+
+  <div class="section">
+    <div class="stitle">🧾 Order Summary</div>
+    <div class="sumbox" id="order-summary">
+      <p class="sr empty">No products selected yet</p>
+    </div>
+    <div class="coupon-box" id="coupon-box"></div>
+  </div>
+
+  <div class="section">
+    <div class="stitle">👤 Your Details</div>
+    <div class="fg">
+      <div class="fr">
+        <div class="fi2"><label for="f-name">Full name</label><input type="text" id="f-name" autocomplete="name" oninput="autoSave()"></div>
+        <div class="fi2"><label for="f-phone">Phone</label><input type="tel" id="f-phone" autocomplete="tel" oninput="autoSave()"></div>
+      </div>
+      <div class="fi2"><label for="f-email">Email (for order confirmation)</label><input type="email" id="f-email" autocomplete="email" oninput="autoSave()"></div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="stitle">🚗 Pickup or Delivery</div>
+    <div class="rg">
+      <label class="ro sel" id="pickup-option" onclick="selDelivery(this,'pickup')">
+        <input type="radio" name="delivery" value="pickup" checked>
+        <div class="rl">🏠 Self pickup<div class="sub">68 Cortlandt Pl, Tenafly, NJ — please park on the street</div></div>
+      </label>
+      <label class="ro disabled" id="delivery-option" onclick="selDelivery(this,'delivery')">
+        <input type="radio" name="delivery" value="delivery">
+        <div class="rl">🚗 Delivery<div class="sub">Within 10 minutes of Tenafly · $30 minimum order</div><div class="del-hint" id="del-hint"></div></div>
+      </label>
+    </div>
+    <div class="fi2" id="addr-field" style="margin-top:12px;display:none;">
+      <label for="f-addr">Delivery address</label>
+      <input type="text" id="f-addr" autocomplete="street-address">
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="stitle">🔪 Slicing</div>
+    <div class="tg" id="slice-group">
+      <button class="tb act" onclick="selSlice(this,'whole')">Whole – I'll slice at home</button>
+      <button class="tb" onclick="selSlice(this,'sliced')">Pre-sliced</button>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="stitle">💬 Notes</div>
+    <div class="fi2"><textarea id="f-notes" placeholder="Questions? Special requests?"></textarea></div>
+  </div>
+
+  <button class="subbtn" id="sub-btn" onclick="submitOrder()" disabled>Place Order</button>
+
+</div>
+</div>
+
+<div class="footer">Kafri Artisan Breads — ✉️ Questions? Message us on WhatsApp</div>
+
+<script>
+// ── מוצרים ── (ה-id-ים חייבים להתאים לעמודות בגיליון הסתיו)
+const PRODUCTS = [
+  { id:'wed-chestnut', group:'bread', price:14, he:'Chestnut Sourdough', badge:'Vegan',
+    desc:'Whole wheat, bread flour and chestnut flour, studded with roasted chestnut pieces. Wholesome, with a rich, nutty chestnut flavor.' },
+  { id:'wed-onion', group:'bread', price:10, he:'Caramelized Onion Sourdough', badge:'Vegan',
+    desc:'Our signature sourdough, folded with slow-caramelized onions for a deep aroma and a sweet-savory flavor made for cold days.' },
+  { id:'wed-pumpkinseed', group:'bread', price:10, he:'Pumpkin Seed Sourdough', badge:'Vegan',
+    desc:'Sourdough loaded with toasted pumpkin seeds, inside and on the crust. Crunchy outside, deeply nutty, with beautiful green flecks in every slice.' },
+  { id:'wed-speltrye', group:'bread', price:10, he:'Spelt & Rye', badge:'Vegan', badge2:'Low Gluten',
+    desc:'Spelt and rye flours with sunflower seeds, finished with an oat crust. Hearty, wholesome, and even better the next day. Lower in gluten than regular wheat bread (not gluten-free).' },
+  { id:'wed-bagel-oat', group:'bread', price:10, he:'Oat-Crusted Jerusalem Bagels (3-pack)', short:'Oat Bagels ×3', badge:'',
+    desc:'Our Jerusalem bagel with a toasted oat crust instead of sesame. A golden, crunchy crust with a gently nutty flavor.' },
+  { id:'wed-cookie', group:'cookie', price:4, he:'Tahini Chocolate Oat Cookie — Single', short:'Cookie', badge:'Dairy' },
+  { id:'wed-cookie3', group:'cookie', price:10, he:'3-Cookie Pack', short:'3-Cookie Pack', badge:'Dairy', badge2:'Best Value' },
+];
+
+const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbzzdF03GIEPXnSFvwKc5II8BhyXX4QUGljF9IRlkOvewwQh6X70_gsh7iogZbrBhB4vUg/exec';
+const FORM_NAME = 'wed-en';
+const FORM_KEY = 'lm_form_status_wed_en';
+const DELIVERY_MIN = 30;   // משלוח רק מעל $30
+const BAKE_WEEKDAY = 3;    // רביעי (0=ראשון)
+
+let qtys = {};
+let deliveryMode = 'pickup';
+let sliceMode = 'whole';
+let appliedCoupon = null;
+PRODUCTS.forEach(p => qtys[p.id] = 0);
+
+// ── תאריך האפייה הקרוב: רביעי הבא (אם היום רביעי — רביעי של השבוע הבא) ──
+function nextBakeDate() {
+  const d = new Date(); d.setHours(12,0,0,0);
+  let add = (BAKE_WEEKDAY - d.getDay() + 7) % 7;
+  if (add === 0) add = 7;
+  d.setDate(d.getDate() + add);
+  return d;
+}
+let BAKE_DATE = nextBakeDate();   // ברירת מחדל עד שהשרת עונה — השרת (לוח ימי האפייה) קובע
+let BAKE_ISO = BAKE_DATE.getFullYear() + '-' + String(BAKE_DATE.getMonth()+1).padStart(2,'0') + '-' + String(BAKE_DATE.getDate()).padStart(2,'0');
+let BAKE_LABEL = BAKE_DATE.toLocaleDateString('en-US', {weekday:'long', day:'numeric', month:'long'});
+document.getElementById('bake-badge').textContent = '🔥 Baking & pickup: ' + BAKE_LABEL;
+
+function showClosedScreen(msgHe) {
+  document.getElementById('form-wrap').style.display = 'none';
+  document.getElementById('closed-screen').classList.add('show');
+  if (msgHe) document.getElementById('closed-msg').textContent = msgHe;
+}
+
+// ── רינדור מוצרים ──
+function productRow(p) {
+  const tag = p.blockedManually ? '<span class="unavail">Currently Unavailable</span>'
+            : (p.soldOut ? '<span class="unavail">Sold Out</span>' : '');
+  const badge = [p.badge, p.badge2].filter(Boolean).map(b => `<span class="pbadge">${b}</span>`).join('');
+  const remain = (p.remaining !== undefined && !p.soldOut && p.remaining <= 5)
+    ? `<div class="remain">Only ${p.remaining} left</div>` : '';
+  return `<div class="pacc ${p.group==='cookie'?'cookie-row':''} ${p.soldOut?'soldout':''}">
+    <div class="pmain">
+      <div class="pinfo">
+        <div class="pname">${p.he}</div>
+        ${(badge||tag) ? `<div style="display:flex;align-items:center;gap:5px;flex-wrap:wrap;margin-top:3px;">${badge}${tag}</div>` : ''}
+        ${p.desc ? `<div class="pdesc">${p.desc}</div>` : ''}
+        ${remain}
+      </div>
+      <div class="pside">
+        <div class="pprice">$${p.price}</div>
+        <div class="qty">
+          <button class="qbtn" onclick="chQty('${p.id}',-1)" ${p.soldOut?'disabled':''} aria-label="Decrease">−</button>
+          <div class="qnum" id="q-${p.id}">${qtys[p.id]}</div>
+          <button class="qbtn" onclick="chQty('${p.id}',1)" ${p.soldOut?'disabled':''} aria-label="Increase">+</button>
+        </div>
+      </div>
+    </div>
+  </div>`;
+}
+
+function renderProducts() {
+  const vis = PRODUCTS.filter(p => !p.hidden);
+  document.getElementById('breads-list').innerHTML  = vis.filter(p => p.group==='bread').map(productRow).join('');
+  const cookies = vis.filter(p => p.group==='cookie');
+  document.getElementById('cookies-list').innerHTML = cookies.map(productRow).join('');
+  document.getElementById('cookies-list').closest('.section').style.display = cookies.length ? '' : 'none';
+}
+
+// ── v15: יום האפייה הפתוח + מלאי — מלוח ימי האפייה בשרת ──
+async function loadBakeDay() {
+  try {
+    const res = await fetch(SCRIPT_URL + '?action=bakeday&form=' + FORM_NAME);
+    const data = await res.json();
+    if (!data.success) return;
+    if (!data.date || !data.open) { showClosedScreen(data.msgEn); return; }
+    BAKE_ISO = data.date;
+    BAKE_LABEL = data.dateEn || BAKE_LABEL;
+    document.getElementById('bake-badge').textContent = '🔥 Baking & pickup: ' + BAKE_LABEL;
+    const note = document.getElementById('cutoff-note');
+    if (note && data.cutoffEn) note.textContent = 'Orders close ' + data.cutoffEn;
+    applyStock(data.stock || {});
+  } catch(e) { console.warn('Bake day load failed:', e); }
+}
+
+function applyStock(stock) {
+  const onMenu = Object.keys(stock).length > 0;
+  PRODUCTS.forEach(p => {
+    const s = stock[p.id];
+    if (!s) { if (onMenu) { p.hidden = true; qtys[p.id] = 0; } return; }  // לא בתפריט של היום הזה
+    p.hidden = false;
+    p.remaining = s.remaining;
+    p.blockedManually = !!s.blocked;
+    p.soldOut = s.remaining <= 0 || !!s.blocked;
+    if (p.soldOut) qtys[p.id] = 0;
+  });
+  renderProducts(); refresh();
+}
+
+function chQty(id, delta) {
+  const p = PRODUCTS.find(x => x.id === id);
+  if (!p || p.soldOut) return;
+  if (delta > 0 && p.remaining !== undefined && qtys[id] >= p.remaining) return;
+  qtys[id] = Math.max(0, qtys[id] + delta);
+  document.getElementById('q-' + id).textContent = qtys[id];
+  refresh();
+}
+
+function refresh() { updateSummary(); updateDeliveryAvailability(); updateSubmit(); }
+
+const getSubtotal = () => PRODUCTS.reduce((s, p) => s + p.price * qtys[p.id], 0);
+function getTotal() {
+  const sub = getSubtotal();
+  return appliedCoupon ? Math.max(0, sub - appliedCoupon.discount) : sub;
+}
+
+function updateSummary() {
+  const box = document.getElementById('order-summary');
+  const sel = PRODUCTS.filter(p => qtys[p.id] > 0);
+  const subtotal = getSubtotal();
+  if (appliedCoupon && subtotal < appliedCoupon.minOrder) {
+    appliedCoupon = null;
+    renderCouponWidget('Order dropped below the coupon minimum — coupon removed.', true);
+  }
+  const discount = appliedCoupon ? Math.min(appliedCoupon.discount, subtotal) : 0;
+  if (!sel.length) { box.innerHTML = '<p class="sr empty">No products selected yet</p>'; return; }
+  let html = sel.map(p => `<div class="sr"><span>${p.short || p.he} × ${qtys[p.id]}</span><span>$${p.price * qtys[p.id]}</span></div>`).join('');
+  if (discount > 0) html += `<div class="sr" style="color:var(--green);"><span>Coupon discount (${appliedCoupon.code})</span><span>−$${discount}</span></div>`;
+  html += `<hr class="sdiv"><div class="sr stot"><span>Total</span><span>$${subtotal - discount}</span></div>`;
+  box.innerHTML = html;
+}
+
+function updateDeliveryAvailability() {
+  const opt = document.getElementById('delivery-option');
+  const total = getTotal();
+  const ok = total >= DELIVERY_MIN;
+  opt.classList.toggle('disabled', !ok);
+  const hint = document.getElementById('del-hint');
+  if (ok) hint.textContent = '';
+  else if (total > 0) hint.textContent = `Add $${DELIVERY_MIN - total} more to unlock delivery`;
+  else hint.textContent = '';
+  if (!ok && deliveryMode === 'delivery') selDelivery(document.getElementById('pickup-option'), 'pickup');
+}
+
+function updateSubmit() { document.getElementById('sub-btn').disabled = !PRODUCTS.some(p => qtys[p.id] > 0); }
+
+// ── קופון ──
+function renderCouponWidget(message, isError) {
+  const box = document.getElementById('coupon-box');
+  if (appliedCoupon) {
+    box.innerHTML = `<div class="coupon-applied"><span>🎟️ ${appliedCoupon.code} — $${appliedCoupon.discount} off</span><button type="button" onclick="removeCoupon()">Remove</button></div>`;
+  } else {
+    box.innerHTML = `<div class="coupon-row"><input type="text" id="f-coupon" placeholder="Coupon code (optional)"><button type="button" class="coupon-btn" onclick="applyCoupon()">Apply</button></div>
+    <p class="coupon-msg${isError?' err':''}">${message||''}</p>`;
+  }
+}
+
+async function applyCoupon() {
+  const input = document.getElementById('f-coupon');
+  const code = input ? input.value.trim() : '';
+  if (!code) { renderCouponWidget('Enter a coupon code.', true); return; }
+  renderCouponWidget('Checking...', false);
+  try {
+    const params = new URLSearchParams();
+    PRODUCTS.forEach(p => params.append('qty_' + p.id, qtys[p.id] || 0));
+    params.set('action', 'checkCoupon'); params.set('form', FORM_NAME); params.set('code', code);
+    const data = await (await fetch(SCRIPT_URL + '?' + params.toString())).json();
+    if (data.success && data.valid) {
+      appliedCoupon = { code: code.toUpperCase(), discount: data.discount, minOrder: data.minOrder || 0 };
+      renderCouponWidget(); refresh();
+    } else {
+      const reasons = {
+        not_found:'Coupon code not found.', inactive:'This coupon is not active.',
+        wrong_form:'This coupon does not apply to this form.',
+        below_minimum:`Order is below the coupon minimum ($${data.minOrder||0}).`,
+        missing_code:'Enter a coupon code.',
+      };
+      renderCouponWidget(data.success ? (reasons[data.reason] || 'Invalid code.') : 'Error checking coupon.', true);
+    }
+  } catch(e) { renderCouponWidget('Network error — try again.', true); }
+}
+
+function removeCoupon() { appliedCoupon = null; renderCouponWidget(); refresh(); }
+
+function selDelivery(el, mode) {
+  if (mode === 'delivery' && getTotal() < DELIVERY_MIN) return;
+  deliveryMode = mode;
+  document.querySelectorAll('.ro').forEach(o => o.classList.remove('sel'));
+  el.classList.add('sel');
+  el.querySelector('input').checked = true;
+  document.getElementById('addr-field').style.display = mode === 'delivery' ? 'block' : 'none';
+}
+
+function selSlice(el, mode) {
+  sliceMode = mode;
+  document.querySelectorAll('#slice-group .tb').forEach(b => b.classList.remove('act'));
+  el.classList.add('act');
+}
+
+function validate() {
+  if (!PRODUCTS.some(p => qtys[p.id] > 0)) { alert('Please select at least one product.'); return false; }
+  if (!document.getElementById('f-name').value.trim()) { alert('Please enter your name.'); document.getElementById('f-name').focus(); return false; }
+  if (!document.getElementById('f-phone').value.trim()) { alert('Please enter your phone number.'); document.getElementById('f-phone').focus(); return false; }
+  if (deliveryMode === 'delivery' && getTotal() < DELIVERY_MIN) { alert('Delivery is available for orders of $30 or more. Please choose self pickup or add more items.'); return false; }
+  if (deliveryMode === 'delivery' && !document.getElementById('f-addr').value.trim()) { alert('Please enter your delivery address.'); document.getElementById('f-addr').focus(); return false; }
+  return true;
+}
+
+// ── שליחה ──
+async function submitOrder() {
+  if (!validate()) return;
+  const name  = document.getElementById('f-name').value.trim();
+  const phone = document.getElementById('f-phone').value.trim();
+  const email = document.getElementById('f-email').value.trim();
+  const addr  = deliveryMode === 'delivery' ? document.getElementById('f-addr').value.trim() : '';
+  const notes = document.getElementById('f-notes').value.trim();
+  const sel   = PRODUCTS.filter(p => qtys[p.id] > 0);
+  const total = getTotal();
+  try { localStorage.setItem('lm_customer', JSON.stringify({name, phone, email})); } catch(e) {}
+
+  const btn = document.getElementById('sub-btn');
+  btn.disabled = true; btn.textContent = 'Sending...';
+
+  const params = new URLSearchParams({
+    name, phone, email, addr, notes, total,
+    lang: 'en', form: FORM_NAME, bakeDate: BAKE_ISO,
+    delivery: deliveryMode === 'delivery' ? 'Delivery' : 'Self Pickup',
+    slicing: sliceMode === 'sliced' ? 'Pre-sliced' : 'Whole',
+    products: sel.map(p => (p.short || p.he) + ' x ' + qtys[p.id]).join('|')
+  });
+  if (appliedCoupon) params.set('coupon', appliedCoupon.code);
+  PRODUCTS.forEach(p => params.append('qty_' + p.id, qtys[p.id] || 0));
+
+  const resetBtn = () => { btn.disabled = false; btn.textContent = 'Place Order'; };
+  try {
+    const data = await (await fetch(SCRIPT_URL + '?' + params.toString(), {method:'GET', redirect:'follow'})).json();
+    if (data.success === true) {
+      showThankYou(name, sel, total, email);
+    } else if (data.error === 'form_closed') {
+      showClosedScreen(); window.scrollTo(0,0);
+    } else if (data.error === 'day_changed') {
+      loadBakeDay();
+      alert('Orders for that baking day just closed, so the form moved to next Wednesday. Please check your order and submit again.'); resetBtn();
+      } else if (data.error === 'day_closed') {
+      showClosedScreen(data.state && data.state.msgEn); window.scrollTo(0,0);
+      } else if (data.error === 'unavailable') {
+      alert((data.nameEn || 'One of the items') + ' is not available on this baking day. Please refresh the page and try again.'); resetBtn();
+      } else if (data.error === 'sold_out') {
+      alert('One of the items just sold out. Please refresh the page to see current availability.'); resetBtn();
+      } else if (data.error === 'delivery_minimum') {
+      alert('Delivery is available for orders of $30 or more. Please choose self pickup or add more items.'); resetBtn();
+      } else if (data.error === 'bake_date_changed') {
+      alert('The baking date has been updated. Please refresh the page and submit again.'); resetBtn();
+      } else if (data.error === 'invalid_coupon') {
+      alert('The applied coupon is no longer valid for this order. Please remove it and try again.'); resetBtn();
+    } else {
+      alert('Oops, something went wrong sending your order. Please try again in a moment or contact us on WhatsApp.\n\n' + (data.error || '')); resetBtn();
+    }
+  } catch(err) {
+    console.error('Order submit failed:', err);
+    alert('We couldn\'t reach the server. Check your connection and try again, or contact us on WhatsApp.'); resetBtn();
+  }
+}
+
+function showThankYou(name, sel, total, email) {
+  document.getElementById('form-wrap').style.display = 'none';
+  document.getElementById('ty-screen').classList.add('show');
+  document.getElementById('ty-sub').textContent =
+    `${name}, your order has been received! Baking on ${BAKE_LABEL}.${email ? ' A confirmation will be sent to your email.' : ''}`;
+  document.getElementById('ty-summary').innerHTML =
+    sel.map(p => `<div class="sr"><span>${p.short || p.he} × ${qtys[p.id]}</span><span>$${p.price * qtys[p.id]}</span></div>`).join('') +
+    `<hr class="sdiv"><div class="sr stot"><span>Total</span><span>$${total}</span></div>`;
+  window.scrollTo(0,0);
+}
+
+function showZelle() {
+  alert('Pay via Zelle to:\n[Enter phone or email]\nAmount: $' + getTotal());
+}
+
+function resetForm() {
+  PRODUCTS.forEach(p => qtys[p.id] = 0);
+  deliveryMode = 'pickup'; sliceMode = 'whole'; appliedCoupon = null;
+  ['f-addr','f-notes'].forEach(id => document.getElementById(id).value = '');
+  document.getElementById('ty-screen').classList.remove('show');
+  document.getElementById('form-wrap').style.display = 'block';
+  selDelivery(document.getElementById('pickup-option'), 'pickup');
+  selSlice(document.querySelector('#slice-group .tb'), 'whole');
+  renderCouponWidget(); renderProducts(); refresh();
+  document.getElementById('sub-btn').textContent = 'Place Order';
+  window.scrollTo(0,0);
+}
+
+// ── שמירת פרטי לקוח (משותף לכל הטפסים) ──
+function autoSave() {
+  const name = document.getElementById('f-name').value.trim();
+  const phone = document.getElementById('f-phone').value.trim();
+  const email = document.getElementById('f-email').value.trim();
+  try { if (name || phone || email) localStorage.setItem('lm_customer', JSON.stringify({name, phone, email})); } catch(e) {}
+}
+function loadSaved() {
+  try {
+    const s = JSON.parse(localStorage.getItem('lm_customer') || 'null');
+    if (!s || !s.name) return;
+    document.getElementById('f-name').value = s.name;
+    document.getElementById('f-phone').value = s.phone || '';
+    document.getElementById('f-email').value = s.email || '';
+    document.getElementById('sbanner-txt').textContent = `Welcome back, ${s.name}! Your details are pre-filled.`;
+    document.getElementById('sbanner').classList.add('show');
+  } catch(e) {}
+}
+function clearSaved() {
+  try { localStorage.removeItem('lm_customer'); } catch(e) {}
+  document.getElementById('sbanner').classList.remove('show');
+  ['f-name','f-phone','f-email'].forEach(id => document.getElementById(id).value = '');
+}
+
+// ── עלי שלכת ──
+(function makeLeaves(){
+  const box = document.getElementById('leaves');
+  const colors = ['#9DB4CC','#B8C9DB','#7E9BB8','#A9BCD0','#C9763C'];
+  const n = window.innerWidth < 600 ? 9 : 16;
+  for (let i = 0; i < n; i++) {
+    const size = 16 + Math.random() * 18;
+    const el = document.createElement('div');
+    el.className = 'leaf';
+    el.style.cssText = `left:${Math.random()*100}%;width:${size}px;height:${size}px;animation-duration:${14+Math.random()*12}s;animation-delay:${-Math.random()*26}s;`;
+    el.innerHTML = `<svg viewBox="0 0 24 24" style="animation-duration:${3+Math.random()*3}s"><g stroke="${colors[i%colors.length]}" stroke-width="1.6" stroke-linecap="round" fill="none"><path d="M12 2v20M3.3 7l17.4 10M3.3 17L20.7 7"/><path d="M12 5.5l-2.2-2.2M12 5.5l2.2-2.2M12 18.5l-2.2 2.2M12 18.5l2.2 2.2"/></g></svg>`;
+    box.appendChild(el);
+  }
+})();
+
+// INIT
+renderProducts();
+refresh();
+renderCouponWidget();
+loadSaved();
+loadBakeDay();
+</script>
+</body>
+</html>

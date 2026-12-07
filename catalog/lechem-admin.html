@@ -129,87 +129,6 @@ body{background:var(--cream);font-family:var(--font);color:var(--txt);min-height
 .msg-panel .apply-btn:hover{background:#a93226;}
 .server-note{font-size:12px;color:var(--green);font-weight:700;margin-bottom:14px;padding:8px 12px;background:var(--green-bg);border-radius:8px;border:1px solid #A5D6A7;}
 
-
-/* ── v10 BAKE CALENDAR ── */
-.cal-toolbar{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:14px;flex-wrap:wrap;}
-.cal-toolbar .server-note{margin:0;flex:1;}
-.refresh-btn{padding:7px 14px;border-radius:8px;border:1px solid var(--border);background:white;cursor:pointer;font-size:12px;font-weight:700;font-family:var(--font);color:var(--txt);}
-.cal-updated{font-size:11px;color:var(--txt2);}
-.cal-loading,.cal-empty{text-align:center;padding:16px;color:var(--txt2);font-size:13px;}
-.cal-error{color:var(--red);padding:16px;}
-.cal-line{direction:rtl;text-align:right;}
-.cal-head{display:flex;justify-content:space-between;align-items:flex-start;gap:14px;flex-wrap:wrap;margin-bottom:12px;}
-.cal-date{font-size:19px;font-weight:900;color:var(--brown);}
-.cal-cutoff{font-size:13px;color:var(--txt);margin-top:3px;}
-.cal-next,.cal-skipnote{font-size:12px;color:var(--txt2);margin-top:4px;}
-.cal-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap;}
-.skip-btn{padding:7px 14px;border-radius:8px;border:1px solid var(--border);background:white;cursor:pointer;font-size:12px;font-weight:700;font-family:var(--font);color:var(--txt2);}
-.skip-btn:hover{border-color:var(--accent);color:var(--accent);background:var(--warm);}
-.cal-hint{font-size:12px;color:var(--txt2);}
-.cal-table{border-top:1px solid var(--border);margin-top:6px;}
-.cal-row{display:grid;grid-template-columns:1fr 96px 86px 80px 34px;gap:8px;align-items:center;padding:9px 0;border-bottom:1px solid var(--border);}
-.cal-hdr{padding:8px 0;}
-.cal-row .pname{font-size:14px;font-weight:700;}
-.cal-row.is-blocked .pname{color:#999;}
-.cal-row.is-sold .pname{text-decoration:line-through;color:#999;}
-.cal-num{font-size:13px;text-align:center;}
-.cal-num .sold{color:var(--red);font-weight:700;font-size:11px;}
-.icon-btn{border:none;background:none;color:var(--txt2);cursor:pointer;font-size:14px;padding:4px 8px;border-radius:6px;}
-.icon-btn:hover{background:var(--red-bg);color:var(--red);}
-.cal-add{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:10px;}
-.cal-add select{padding:8px 10px;border:1px solid var(--border);border-radius:8px;font-family:var(--font);font-size:13px;background:white;}
-.cal-add .cell-input{width:80px;}
-.cal-details{margin-top:14px;background:var(--warm);border:1px solid var(--accent-l);border-radius:10px;padding:10px 14px;}
-.cal-details summary{cursor:pointer;font-size:13px;font-weight:700;color:var(--brown);}
-.cal-skips{margin-top:16px;padding-top:12px;border-top:1px dashed var(--border);}
-.cal-sub{font-size:12px;font-weight:900;color:var(--brown);margin-bottom:8px;}
-.chips{display:flex;gap:6px;flex-wrap:wrap;}
-.chip{display:inline-flex;align-items:center;gap:6px;background:var(--warm);border:1px solid var(--accent-l);border-radius:14px;padding:4px 10px;font-size:12px;}
-.chip button{border:none;background:none;cursor:pointer;color:var(--txt2);font-size:12px;}
-@media(max-width:560px){.cal-row{grid-template-columns:1fr 70px 64px 52px 28px;gap:5px;}.cal-row .pname{font-size:13px;}}
-
-
-/* ── v12 WIN-BACK ── */
-.wb-panel{direction:rtl;text-align:right;}
-.wb-filters{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end;}
-.wb-filters .field{min-width:120px;}
-.wb-filters .field input{width:110px;}
-.wb-chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px;}
-.wb-chip{padding:5px 12px;border-radius:14px;border:1px solid var(--accent-l);background:var(--warm);font-size:12px;font-family:var(--font);cursor:pointer;color:var(--brown);font-weight:700;}
-.wb-summary{font-size:13px;color:var(--txt2);margin:14px 0 6px;}
-.wb-row{display:grid;grid-template-columns:28px 1.6fr 60px 90px 60px 1fr 46px;gap:8px;align-items:center;padding:9px 0;border-bottom:1px solid var(--border);}
-.wb-hdr{border-bottom:2px solid var(--border);}
-.wb-sub{font-size:11px;color:var(--txt2);margin-top:2px;}
-.wb-warn{color:var(--accent);}
-.wb-lang-tag{font-size:9px;font-weight:700;padding:1px 5px;border-radius:6px;background:var(--warm);border:1px solid var(--accent-l);color:var(--accent);}
-.wb-tpl{margin-top:16px;background:var(--warm);border:1px solid var(--accent-l);border-radius:10px;padding:12px 14px;}
-.wb-tpl summary{cursor:pointer;font-size:13px;font-weight:700;color:var(--brown);}
-.wb-tpl input[type=text],.wb-tpl textarea{width:100%;padding:8px 12px;border:1px solid var(--border);border-radius:8px;font-size:14px;font-family:var(--font);outline:none;margin-top:4px;background:#fff;}
-.wb-tpl textarea{min-height:120px;resize:vertical;line-height:1.5;}
-.wb-tpl label{font-size:11px;font-weight:700;color:var(--txt2);display:block;margin-top:10px;}
-.wb-lang{padding:5px 14px;border:1px solid var(--border);border-radius:8px;background:#fff;cursor:pointer;font-family:var(--font);font-size:12px;font-weight:700;color:var(--txt2);}
-.wb-lang.act{border-color:var(--accent);color:var(--accent);background:#fff8ee;}
-.wb-preview{white-space:pre-wrap;background:#fff;border:1px dashed var(--accent-l);border-radius:8px;padding:10px 12px;font-size:13px;line-height:1.6;margin-top:4px;}
-.wb-sendbar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:16px;}
-.wb-sendbar .btn-primary{width:auto;padding:12px 22px;}
-.wb-sendbar .btn-primary:disabled{background:var(--border);cursor:not-allowed;}
-.wb-res{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding:10px 0;border-bottom:1px solid var(--border);}
-.wb-res a.open-btn{text-decoration:none;display:inline-block;}
-@media(max-width:600px){.wb-row{grid-template-columns:24px 1fr 40px 70px;}.wb-row>div:nth-child(5),.wb-row>div:nth-child(6){display:none;}}
-
-
-/* ── v13 EVENT + ANNOUNCE ── */
-.ev-day{border:1px solid var(--border);border-radius:12px;padding:12px 14px;margin-top:12px;background:#fffdf9;}
-.ann-stats{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:8px;margin:6px 0 4px;}
-.ann-stat{background:var(--warm);border:1px solid var(--accent-l);border-radius:10px;padding:10px;text-align:center;}
-.ann-stat b{display:block;font-size:22px;color:var(--brown);}
-.ann-stat span{font-size:11px;color:var(--txt2);}
-.ann-lang{padding:5px 14px;border:1px solid var(--border);border-radius:8px;background:#fff;cursor:pointer;font-family:var(--font);font-size:12px;font-weight:700;color:var(--txt2);}
-.ann-lang.act{border-color:var(--accent);color:var(--accent);background:#fff8ee;}
-.ann-done{background:#E8F5E9;border:1px solid #A5D6A7;border-radius:10px;padding:12px;margin-top:12px;font-size:14px;line-height:1.7;}
-.ann-row{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:14px;}
-.ann-row input{flex:1;min-width:200px;padding:9px 12px;border:1px solid var(--border);border-radius:8px;font-family:var(--font);font-size:14px;direction:ltr;}
-
 /* SAVE BAR */
 .save-bar{position:fixed;bottom:0;left:0;right:0;background:white;border-top:1px solid var(--border);padding:14px 24px;display:flex;align-items:center;justify-content:space-between;gap:12px;}
 .save-status{font-size:13px;color:var(--txt2);}
@@ -257,106 +176,100 @@ body{background:var(--cream);font-family:var(--font);color:var(--txt);min-height
   <div class="main">
 
     <!-- STATS -->
-    <div class="stats-grid" style="display:none">
+    <div class="stats-grid">
       <div class="stat-card"><span class="stat-value" id="stat-open">—</span><span class="stat-label">Forms Open</span></div>
       <div class="stat-card"><span class="stat-value" id="stat-closed">—</span><span class="stat-label">Forms Closed</span></div>
     </div>
 
     <!-- TABS -->
     <div class="tabs">
-      <button class="tab active" onclick="switchTab('calendar')">📅 לוח אפייה</button>
-      <button class="tab" onclick="switchTab('winback')">🔁 לקוחות לחזרה</button>
-      <button class="tab" onclick="switchTab('announce')">📣 הודעה ללקוחות</button>
-      <button class="tab" onclick="switchTab('forms')">🔒 טפסים אחרים</button>
+      <button class="tab active" onclick="switchTab('bread')">🍞 לחמים</button>
+      <button class="tab" onclick="switchTab('hala')">🕯️ חלות שישי</button>
+      <button class="tab" onclick="switchTab('fall')">❄️ רביעי</button>
+      <button class="tab" onclick="switchTab('forms')">🔒 Form Status</button>
     </div>
 
-    <!-- TAB: CALENDAR (v10) -->
-    <div class="tab-panel active" id="tab-calendar">
-      <div class="cal-toolbar">
-        <div class="server-note">✓ כל קו פתוח ליום אפייה אחד, נסגר ונפתח לבד לפי השעון. כאן סוגרים מוקדם, מדלגים על ימים ומעדכנים כמויות — הכול חי, מול הגיליון.</div>
-        <div style="display:flex;align-items:center;gap:8px;"><span class="cal-updated" id="cal-updated"></span><button class="refresh-btn" onclick="loadCalendar()">↻ רענן</button></div>
+    <!-- TAB: BREAD -->
+    <div class="tab-panel active" id="tab-bread">
+      <div class="section">
+        <div class="section-title">📦 זמינות לחמים ליום אפייה</div>
+        <div class="server-note">✓ נשלף בזמן אמת מגיליון המלאי (stock) — חסימה כאן משפיעה מיידית על טופס ההזמנה, אבל המוצר נשאר גלוי ללקוחות (רק לא ניתן להזמנה)</div>
+        <div class="avail-header">
+          <div class="col-h">מוצר</div>
+          <div class="col-h" style="text-align:center">תאריך אפייה</div>
+          <div class="col-h" style="text-align:center">נותר / מקסימום</div>
+          <div class="col-h" style="text-align:center">ניתן להזמנה</div>
+        </div>
+        <div id="bread-availability-rows">
+          <div style="text-align:center;padding:20px;color:var(--txt2);font-size:13px;">טוען מהשרת...</div>
+        </div>
       </div>
-      <div id="calendar-lines"><div class="cal-loading">טוען...</div></div>
+
       <div class="section" style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;">
-        <span style="font-size:13px;color:var(--txt2);">ברירת המחדל לכל יום אפייה מגיעה מגיליון <b>BakeTemplate</b>. שינוי שם/מחיר/תיאור של לחם האופה — בגיליון stock.</span>
+        <span style="font-size:13px;color:var(--txt2);">מחירים, שמות ותמונות מנוהלים בקוד הטופס ובגיליון Google Sheets. הבקרה כאן היא רק זמינות להזמנה ליום אפייה ספציפי.</span>
         <div class="links-row">
-          <a class="preview-link" href="order-he.html" target="_blank">↗ לחמים</a>
-          <a class="preview-link" href="order-fall-he.html" target="_blank">↗ סתיו</a>
-          <a class="preview-link" href="order-hala-he.html" target="_blank">↗ חלות</a>
+          <a class="preview-link" href="order-he.html" target="_blank">↗ טופס עברית</a>
+          <a class="preview-link" href="order-en.html" target="_blank">↗ English Form</a>
         </div>
       </div>
     </div>
 
-    <!-- TAB: WIN-BACK (v12) -->
-    <div class="tab-panel" id="tab-winback">
-      <div class="section wb-panel">
-        <div class="section-title">🔁 לקוחות קבועים שלא הזמינו לאחרונה</div>
-        <div class="wb-filters">
-          <div class="field"><label>לפחות הזמנות</label><input type="number" id="wb-min" min="1" value="4"></div>
-          <div class="field"><label>ללא הזמנה ב- (ימים)</label><input type="number" id="wb-days" min="1" value="30"></div>
-          <div class="field"><label>הסתר אם קיבל הודעה ב- (ימים)</label><input type="number" id="wb-cool" min="0" value="60"></div>
-          <label style="font-size:12px;display:flex;align-items:center;gap:6px;"><input type="checkbox" id="wb-showc"> הצג גם כאלה שקיבלו הודעה</label>
-          <button class="open-btn" onclick="wbSearch()">🔍 חפש</button>
+    <!-- TAB: HALA -->
+    <div class="tab-panel" id="tab-hala">
+      <div class="section">
+        <div class="section-title">📅 Friday Baking Schedule</div>
+        <div class="date-grid">
+          <div class="field"><label>Baking Date (Friday)</label><input type="date" id="hala-baking-date" onchange="updateHalaPreview()"></div>
+          <div class="field"><label>Pickup / Delivery</label><input type="date" id="hala-delivery-date" onchange="updateHalaPreview()"></div>
+          <div class="field"><label>Delivery Time</label><input type="text" id="hala-delivery-time" placeholder="e.g. 2:00–5:00 PM" onchange="updateHalaPreview()"></div>
+          <div class="field"><label>Order Cutoff</label><input type="text" id="hala-order-cutoff" placeholder="e.g. Thursday midnight" onchange="updateHalaPreview()"></div>
         </div>
-        <div class="wb-chips">
-          <span class="cal-hint">ללא הזמנה:</span>
-          <button class="wb-chip" onclick="wbPreset(30)">חודש</button>
-          <button class="wb-chip" onclick="wbPreset(60)">חודשיים</button>
-          <button class="wb-chip" onclick="wbPreset(90)">3 חודשים</button>
-          <button class="wb-chip" onclick="wbPreset(120)">4 חודשים</button>
-        </div>
-        <div class="wb-summary" id="wb-summary"></div>
-        <div id="wb-list"></div>
+        <div class="fresh-preview" id="hala-fresh-preview">🕯️ Preview will appear here after you fill in the dates</div>
+      </div>
 
-        <details class="wb-tpl" open>
-          <summary>✉️ ההודעה ללקוח (נשלחת בשפה של הלקוח)</summary>
-          <div style="display:flex;gap:6px;margin-top:10px;align-items:center;flex-wrap:wrap;">
-            <button class="wb-lang act" data-lang="he" onclick="wbShowTemplate('he')">עברית</button>
-            <button class="wb-lang" data-lang="en" onclick="wbShowTemplate('en')">English</button>
-            <button class="skip-btn" onclick="wbResetTemplate()" style="margin-inline-start:auto;">↺ חזור לנוסח המקורי</button>
-          </div>
-          <label>נושא המייל</label><input type="text" id="wb-subject" oninput="wbOnEdit()">
-          <label>ההודעה (מייל + SMS/וואטסאפ) — <span dir="ltr">{name} {code} {expires} {link}</span> מתמלאים אוטומטית</label>
-          <textarea id="wb-body" oninput="wbOnEdit()"></textarea>
-          <label>תצוגה מקדימה</label><div class="wb-preview" id="wb-preview"></div>
-          <p class="cal-hint" style="margin-top:8px;">🎟️ קופון אישי חד-פעמי: $5 הנחה בהזמנה מ-$30 · לחמי מחמצת וסתיו · תוקף
-            <input type="number" id="wb-exp" value="14" min="1" style="width:56px;padding:3px 6px;border:1px solid var(--border);border-radius:6px;" oninput="wbPreview()"> ימים.
-            במייל מתווספים אוטומטית כתובת העסק ואפשרות הסרה.</p>
-        </details>
-
-        <div class="wb-sendbar">
-          <label style="font-size:13px;display:flex;align-items:center;gap:6px;"><input type="checkbox" id="wb-email" checked> שלח מייל אוטומטית (ללקוחות עם אימייל)</label>
-          <button class="btn-primary" id="wb-send" onclick="wbSend()" disabled>בחר לקוחות מהרשימה</button>
+      <div class="section">
+        <div class="section-title">🛒 Hala & Babka Products</div>
+        <div class="prod-header">
+          <div class="col-h">Product</div>
+          <div class="col-h" style="text-align:center">Price ($)</div>
+          <div class="col-h" style="text-align:center">Max Stock</div>
+          <div class="col-h" style="text-align:center">Sold Out</div>
+          <div class="col-h" style="text-align:center">Visible</div>
+          <div class="col-h" style="text-align:center">Status</div>
         </div>
-        <div id="wb-results"></div>
+        <div id="hala-product-rows"></div>
+      </div>
+
+      <div class="section" style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;">
+        <span style="font-size:13px;color:var(--txt2);">Changes saved to this browser & reflected in order forms.</span>
+        <div class="links-row">
+          <a class="preview-link" href="order-hala-he.html" target="_blank">↗ טופס חלות עברית</a>
+          <a class="preview-link" href="order-hala-en.html" target="_blank">↗ Hala Form English</a>
+        </div>
       </div>
     </div>
 
-    <div class="tab-panel" id="tab-announce">
-      <div class="section wb-panel">
-        <div class="section-title">📣 הודעה לכל הלקוחות — חג ההודיה</div>
-        <p class="cal-hint">נשלח פעם אחת לכל לקוח שהזמין אי פעם ויש לו אימייל (בלי מי שביקש הסרה), בשפה שבה הוא בדרך כלל מזמין. בלי קופון.</p>
-        <div class="ann-stats" id="ann-stats"></div>
-        <p class="cal-hint" id="ann-quota"></p>
-        <div class="wb-tpl">
-          <div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap;">
-            <button class="ann-lang act" data-lang="he" onclick="annShow('he')">עברית</button>
-            <button class="ann-lang" data-lang="en" onclick="annShow('en')">English</button>
-            <button class="skip-btn" onclick="annReset()" style="margin-inline-start:auto;">↺ חזור לנוסח המקורי</button>
-          </div>
-          <label>נושא המייל</label><input type="text" id="ann-subject" oninput="annOnEdit()">
-          <label>ההודעה — <span dir="ltr">{name} {link}</span> מתמלאים אוטומטית</label>
-          <textarea id="ann-body" oninput="annOnEdit()" style="min-height:200px;"></textarea>
-          <label>קישור</label><input type="text" id="ann-link" dir="ltr" oninput="annOnEdit()">
-          <label>תצוגה מקדימה</label><div class="wb-preview" id="ann-preview"></div>
+    <!-- TAB: FALL -->
+    <div class="tab-panel" id="tab-fall">
+      <div class="section">
+        <div class="section-title">❄️ קולקציית רביעי — זמינות ליום אפייה</div>
+        <div class="server-note">✓ נשלף מגיליון FallStock (משמש את קולקציית רביעי). כמות מקסימלית משנים בגיליון עצמו; כאן חוסמים/פותחים מוצר ליום אפייה.</div>
+        <div class="avail-header">
+          <div class="col-h">מוצר</div>
+          <div class="col-h" style="text-align:center">תאריך אפייה</div>
+          <div class="col-h" style="text-align:center">נותר / מקסימום</div>
+          <div class="col-h" style="text-align:center">ניתן להזמנה</div>
         </div>
-        <div class="ann-row">
-          <input type="email" id="ann-test" placeholder="your@email.com">
-          <button class="open-btn" id="ann-test-btn" onclick="annTest()">✉️ שלח לי מייל בדיקה</button>
+        <div id="fall-availability-rows">
+          <div style="text-align:center;padding:20px;color:var(--txt2);font-size:13px;">טוען מהשרת...</div>
         </div>
-        <div class="wb-sendbar"><span class="cal-hint">לא יישלח פעמיים לאותו לקוח.</span>
-          <button class="btn-primary" id="ann-send" onclick="annSend()" disabled>טוען...</button></div>
-        <div id="ann-results"></div>
+      </div>
+      <div class="section" style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;">
+        <span style="font-size:13px;color:var(--txt2);">שורות המלאי לרביעי הקרוב נוצרות אוטומטית (ברירת מחדל: 8 מכל לחם).</span>
+        <div class="links-row">
+          <a class="preview-link" href="order-wed-he.html" target="_blank">↗ טופס רביעי עברית</a>
+          <a class="preview-link" href="order-wed-en.html" target="_blank">↗ Wednesday Form English</a>
+        </div>
       </div>
     </div>
 
@@ -364,13 +277,19 @@ body{background:var(--cream);font-family:var(--font);color:var(--txt);min-height
     <div class="tab-panel" id="tab-forms">
       <div class="section">
         <div class="section-title">🔒 Order Form Status</div>
-        <div class="server-note">✓ טפסי לחמים, סתיו וחלות נשלטים עכשיו מלוח האפייה. כאן — טפסים מיוחדים בלבד.</div>
+        <div class="server-note">✓ סגירה/פתיחה שמורה בשרת — עובדת על כל המכשירים של כל הלקוחות</div>
         <div id="form-rows-container">
           <div style="text-align:center;padding:20px;color:var(--txt2);font-size:13px;">טוען סטטוסים מהשרת...</div>
         </div>
       </div>
     </div>
 
+  </div>
+
+  <!-- SAVE BAR -->
+  <div class="save-bar">
+    <span class="save-status" id="save-status">Unsaved changes</span>
+    <button class="save-btn" onclick="saveAll()">Save Changes</button>
   </div>
 
 </div>
@@ -394,13 +313,18 @@ const HALA_PRODUCTS = [
 ];
 
 const FORM_DEFS = [
+  { key:'bread-he', name:'🇮🇱 טופס לחמים – עברית',   url:'order-he.html'      },
+  { key:'bread-en', name:'🇺🇸 Bread Form – English',  url:'order-en.html'      },
   { key:'pesach',   name:'🍷 טופס פסח – ללא גלוטן',   url:'order-pesach.html'  },
-  { key:'gf-he',    name:'🌾 טופס ללא גלוטן – עברית', url:'order-gf-he.html'   },
+  { key:'hala-he',  name:'🕯️ טופס חלות – עברית',     url:'order-hala-he.html' },
+  { key:'hala-en',  name:'🕯️ Hala Form – English',   url:'order-hala-en.html' },
+  { key:'wed-he',   name:'❄️ טופס רביעי – עברית',     url:'order-wed-he.html'  },
+  { key:'wed-en',   name:'❄️ Wednesday Form – English', url:'order-wed-en.html' },
 ];
 
 let settings = {};
 let formStatuses = {};   // loaded from server
-let activeTab = 'calendar';
+let activeTab = 'bread';
 
 // ── AUTH ──
 function login() {
@@ -408,9 +332,11 @@ function login() {
   if (val === ADMIN_PASSWORD) {
     document.getElementById('login-screen').style.display = 'none';
     document.getElementById('admin-app').classList.add('show');
-    adminKey = val;
+    loadSettings();
+    renderHalaProducts();
     loadFormStatuses();
-    loadCalendar();
+    loadBreadAvailability();
+    loadBreadAvailability('FallStock', 'fall-availability-rows');
   } else {
     document.getElementById('login-error').textContent = 'Incorrect password.';
     document.getElementById('password-input').value = '';
@@ -428,11 +354,9 @@ function logout() {
 // ── TABS ──
 function switchTab(tab) {
   activeTab = tab;
-  document.querySelectorAll('.tab').forEach((t,i) => t.classList.toggle('active', ['calendar','winback','announce','forms'][i] === tab));
+  document.querySelectorAll('.tab').forEach((t,i) => t.classList.toggle('active', ['bread','hala','fall','forms'][i] === tab));
   document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
   document.getElementById('tab-' + tab).classList.add('active');
-  if (tab === 'winback') wbInit();
-  if (tab === 'announce') annInit();
 }
 
 // ── SETTINGS (Hala tab only — decorative localStorage settings, unchanged for now) ──
@@ -622,7 +546,6 @@ function fmtShort(dateStr) {
 function updateStats() {
   const open   = Object.values(formStatuses).filter(s => !s.closed).length;
   const closed = Object.values(formStatuses).filter(s => s.closed).length;
-  if (!document.getElementById('stat-open')) return;
   document.getElementById('stat-open').textContent   = open   + '/' + FORM_DEFS.length;
   document.getElementById('stat-closed').textContent = closed + '/' + FORM_DEFS.length;
 }
@@ -731,496 +654,10 @@ function showToast(msg, isError) {
   setTimeout(() => t.classList.remove('show'), 3000);
 }
 
-
-// ════════════════════════════════════════════════════════════
-// v10 — לוח ימי אפייה (Bake Calendar)
-// ════════════════════════════════════════════════════════════
-const LINE_ICONS  = { sourdough: '🍞', fall: '🍂', challah: '🕯️', thanksgiving: '🦃', hanukkah: '🍩' };
-const LINE_SHEETS = { sourdough: 'stock', fall: 'FallStock', challah: 'HalaStock', thanksgiving: 'TGStock', hanukkah: 'HanukkahStock' };
-let adminKey = '';
-let calData = null;
-
-function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c])); }
-
-async function api(params) {
-  const q = new URLSearchParams(Object.assign({ key: adminKey }, params));
-  const res = await fetch(SCRIPT_URL + '?' + q.toString());
-  return res.json();
-}
-
-async function loadCalendar() {
-  const box = document.getElementById('calendar-lines');
-  if (!calData) box.innerHTML = '<div class="cal-loading">טוען את לוח האפייה מהשרת...</div>';
-  try {
-    const data = await api({ action: 'adminCalendar' });
-    if (!data.success) { box.innerHTML = `<div class="cal-error">שגיאה: ${esc(data.error)}</div>`; return; }
-    calData = data;
-    renderCalendar();
-  } catch (e) {
-    box.innerHTML = '<div class="cal-error">שגיאת רשת בטעינת לוח האפייה. בדוק חיבור ונסה לרענן.</div>';
-  }
-}
-
-function renderCalendar() {
-  const box = document.getElementById('calendar-lines');
-  const order = ['hanukkah', 'sourdough', 'challah', 'fall', 'thanksgiving'];
-  box.innerHTML = order.filter(k => calData.lines[k]).map(k => renderLine(calData.lines[k])).join('');
-  document.getElementById('cal-updated').textContent = 'עודכן: ' + new Date().toLocaleTimeString('he-IL', { hour: '2-digit', minute: '2-digit' });
-}
-
-function renderLine(L) {
-  const st = L.state;
-  if (st.event) return renderEventLine(L);
-  if (st.seasonClosed && !st.date) return `<div class="section"><div class="section-title">${LINE_ICONS[L.key]} ${esc(L.nameHe)}</div><p class="cal-hint">🔒 העונה סגורה. ללקוחות מוצג: "${esc(st.msgHe)}"</p></div>`;
-  if (!st.date) return `<div class="section"><div class="section-title">${LINE_ICONS[L.key]} ${esc(L.nameHe)}</div><p>אין ימי אפייה פתוחים.</p></div>`;
-  const badge = st.open
-    ? `<span class="open-badge">פתוח להזמנות ✓</span>`
-    : `<span class="closed-badge">נסגר מוקדם ✗</span>`;
-  const closeBtn = st.open
-    ? `<button class="close-btn" onclick="toggleClosePanel('${L.key}')">סגור מוקדם</button>`
-    : `<button class="open-btn" onclick="setDayClosed('${L.key}','${st.date}',false)">פתח מחדש</button>`;
-  const nextInfo = st.next
-    ? `<div class="cal-next">הבא בתור: <b>${esc(st.next.dateHe)}</b> · ייפתח אוטומטית ${esc(st.next.opensHe)}</div>` : '';
-  const skipped = (st.skipped || []).length
-    ? `<div class="cal-skipnote">⏭️ מדלג על: ${st.skipped.map(s => esc(s.date.slice(5).split('-').reverse().join('/'))).join(', ')}</div>` : '';
-  return `
-  <div class="section cal-line" id="line-${L.key}">
-    <div class="section-title">${LINE_ICONS[L.key]} ${esc(L.nameHe)}</div>
-    <div class="cal-head">
-      <div>
-        <div class="cal-date">${esc(st.dateHe)}</div>
-        <div class="cal-cutoff">ההזמנות נסגרות: <b>${esc(st.cutoffHe)}</b></div>
-        ${nextInfo}${skipped}
-      </div>
-      <div class="cal-actions">${badge} ${closeBtn}
-        <button class="skip-btn" onclick="skipDay('${L.key}','${st.date}','${esc(st.dateHe)}')">דלג על היום הזה</button>
-      </div>
-    </div>
-    <div class="msg-panel" id="close-${L.key}">
-      <label>הודעה ללקוחות בעברית (לא חובה)</label>
-      <textarea id="close-he-${L.key}" placeholder="אזל — תודה לכולם!"></textarea>
-      <label>Message in English (optional)</label>
-      <textarea id="close-en-${L.key}" placeholder="Sold out — thank you all!"></textarea>
-      <p class="cal-hint">ללקוחות יוצג גם מתי ייפתח יום האפייה הבא.</p>
-      <button class="apply-btn" onclick="setDayClosed('${L.key}','${st.date}',true)">אשר סגירה</button>
-    </div>
-    ${renderDay(L.key, L.current, 'cur')}
-    ${L.next ? `<details class="cal-details"><summary>📅 יום האפייה הבא — ${esc(L.next.dateHe)} (אפשר להכין מראש)</summary>${renderDay(L.key, L.next, 'nxt')}
-      <div class="cal-actions" style="margin-top:10px;"><button class="skip-btn" onclick="skipDay('${L.key}','${L.next.date}','${esc(L.next.dateHe)}')">דלג על ${esc(L.next.dateHe)}</button></div></details>` : ''}
-    ${renderSkips(L)}
-  </div>`;
-}
-
-function renderEventLine(L) {
-  const days = L.days || [];
-  if (!days.length) return `<div class="section"><div class="section-title">${LINE_ICONS[L.key]} ${esc(L.nameHe)}</div><p>ההזמנות לאירוע הסתיימו.</p></div>`;
-  const ak = L.key + '-all', anyOpen = days.some(d => d.open);
-  return `<div class="section cal-line" id="line-${L.key}">
-    <div class="section-title">${LINE_ICONS[L.key]} ${esc(L.nameHe)}</div>
-    <div class="cal-head"><div class="cal-cutoff">${anyOpen ? 'הטופס פתוח להזמנות' : '<b>הטופס סגור — כל הימים סגורים</b>'}</div>
-      <div class="cal-actions">${anyOpen ? `<button class="close-btn" onclick="toggleClosePanel('${ak}')">סגור את כל הטופס</button>`
-                                        : `<button class="open-btn" onclick="setEventAllClosed('${L.key}', false)">פתח את כל הימים</button>`}</div></div>
-    <div class="msg-panel" id="close-${ak}">
-      <label>הודעה ללקוחות בעברית (לא חובה)</label><textarea id="close-he-${ak}" placeholder="ההזמנות סגורות — תודה לכולם!"></textarea>
-      <label>Message in English (optional)</label><textarea id="close-en-${ak}" placeholder="Orders are closed — thank you all!"></textarea>
-      <p class="cal-hint">כל הימים ייסגרו, והלקוחות יראו את ההודעה במקום הטופס.</p>
-      <button class="apply-btn" onclick="setEventAllClosed('${L.key}', true)">אשר סגירה של כל הטופס</button>
-    </div>
-    ${days.map(d => {
-      const k = L.key + '-' + d.date;
-      const sum = d.info ? d.info.rows.reduce((a, r) => a + r.ordered, 0) : 0;
-      return `<div class="ev-day">
-        <div class="cal-head">
-          <div><div class="cal-date">${esc(d.dateHe)} · <span dir="ltr">${esc(d.hoursHe)}</span></div>
-            <div class="cal-cutoff">ההזמנות נסגרות אוטומטית: <b>${esc(d.cutoffHe)}</b> · הוזמנו ${sum} פריטים</div></div>
-          <div class="cal-actions">${d.open ? '<span class="open-badge">פתוח להזמנות ✓</span>' : '<span class="closed-badge">סגור ✗</span>'}
-            ${d.open ? `<button class="close-btn" onclick="toggleClosePanel('${k}')">סגור את היום</button>`
-                     : `<button class="open-btn" onclick="setDayClosed('${L.key}','${d.date}',false)">פתח מחדש</button>`}</div>
-        </div>
-        <div class="msg-panel" id="close-${k}">
-          <label>הודעה ללקוחות בעברית (לא חובה)</label><textarea id="close-he-${k}" placeholder="אזל — תודה לכולם!"></textarea>
-          <label>Message in English (optional)</label><textarea id="close-en-${k}" placeholder="Sold out — thank you all!"></textarea>
-          <p class="cal-hint">שאר הימים נשארים פתוחים.</p>
-          <button class="apply-btn" onclick="setDayClosed('${L.key}','${d.date}',true,'${k}')">אשר סגירה</button>
-        </div>
-        ${renderDay(L.key, d.info, 'ev' + d.date.slice(-2))}
-      </div>`; }).join('')}
-  </div>`;
-}
-
-function renderDay(lineKey, day, tag) {
-  if (!day) return '';
-  const rows = day.rows.map(r => {
-    const rid = `${tag}-${lineKey}-${r.product_id}`;
-    return `<div class="cal-row ${r.blocked ? 'is-blocked' : ''} ${r.remaining <= 0 ? 'is-sold' : ''}">
-      <div class="pname">${esc(r.nameHe)}</div>
-      <div class="cal-num">${r.ordered} / ${r.max}${r.remaining <= 0 ? ' <span class="sold">אזל</span>' : ''}</div>
-      <div><input class="cell-input" type="number" min="${r.ordered}" value="${r.max}" id="qty-${rid}"
-          onchange="setQty('${lineKey}','${day.date}','${r.product_id}', this.value, ${r.max}, this)"></div>
-      <div class="toggle-wrap"><label class="toggle" title="ניתן להזמנה">
-        <input type="checkbox" ${r.blocked ? '' : 'checked'} onchange="setBlocked('${lineKey}','${day.date}','${r.product_id}', !this.checked, this)">
-        <div class="toggle-track"></div><div class="toggle-thumb"></div></label></div>
-      <div>${r.ordered > 0 ? '' : `<button class="icon-btn" title="הורד מהתפריט" onclick="removeProduct('${lineKey}','${day.date}','${r.product_id}')">✕</button>`}</div>
-    </div>`;
-  }).join('') || '<div class="cal-empty">אין מוצרים בתפריט של היום הזה.</div>';
-  const add = day.notOnMenu.length ? `
-    <div class="cal-add">
-      <select id="add-${tag}-${lineKey}">${day.notOnMenu.map(p => `<option value="${esc(p.product_id)}">${esc(p.nameHe)}</option>`).join('')}</select>
-      <input class="cell-input" type="number" min="1" value="6" id="addq-${tag}-${lineKey}">
-      <button class="open-btn" onclick="addProduct('${lineKey}','${day.date}','${tag}')">+ הוסף לתפריט</button>
-    </div>` : '';
-  return `<div class="cal-table">
-    <div class="cal-row cal-hdr"><div class="col-h">מוצר</div><div class="col-h">הוזמן / מקס׳</div><div class="col-h">כמות מקס׳</div><div class="col-h">ניתן להזמנה</div><div></div></div>
-    ${rows}</div>${add}`;
-}
-
-function renderSkips(L) {
-  const list = L.skips.length
-    ? L.skips.map(s => `<span class="chip">${esc(s.dateHe)}${s.reason ? ' · ' + esc(s.reason) : ''}
-        <button onclick="unskip('${L.key}','${s.date}')" title="בטל דילוג">✕</button></span>`).join('')
-    : '<span class="cal-hint">אין ימי דילוג מתוכננים.</span>';
-  return `<div class="cal-skips">
-    <div class="cal-sub">⏭️ ימים שלא אופים בהם</div>
-    <div class="chips">${list}</div>
-    <div class="cal-add">
-      <input type="date" id="skip-date-${L.key}" class="cell-input" style="width:auto;">
-      <input type="text" id="skip-reason-${L.key}" class="cell-input" placeholder="סיבה (לא חובה)" style="width:auto;text-align:right;">
-      <button class="skip-btn" onclick="addSkip('${L.key}')">הוסף דילוג</button>
-    </div>
-  </div>`;
-}
-
-function toggleClosePanel(k) { document.getElementById('close-' + k).classList.toggle('show'); }
-
-async function run(params, okMsg) {
-  try {
-    const r = await api(params);
-    if (r.success) { if (okMsg) showToast(okMsg); await loadCalendar(); return r; }
-    const msgs = {
-      below_ordered: `לא ניתן — כבר הוזמנו ${r.ordered}`,
-      has_orders: 'לא ניתן להוריד — יש כבר הזמנות על המוצר',
-      not_a_bake_day: 'התאריך שנבחר הוא לא יום אפייה של הקו הזה',
-      unauthorized: 'סיסמה שגויה — התחבר מחדש',
-    };
-    showToast('שגיאה: ' + (msgs[r.error] || r.error), true);
-    await loadCalendar();
-  } catch (e) { showToast('שגיאת רשת — בדוק חיבור', true); }
-}
-
-function setDayClosed(line, date, closed, panelKey) {
-  const pk = panelKey || line;
-  const msgHe = closed ? (document.getElementById('close-he-' + pk)?.value.trim() || '') : '';
-  const msgEn = closed ? (document.getElementById('close-en-' + pk)?.value.trim() || '') : '';
-  run({ action: 'setDayClosed', line, date, closed: String(closed), msgHe, msgEn }, closed ? '🔒 יום האפייה נסגר להזמנות' : '✓ יום האפייה נפתח מחדש');
-}
-// v14: סגירה / פתיחה של כל ימי האירוע בבת אחת (סגירה ידנית של כל הטופס)
-async function setEventAllClosed(line, closed) {
-  const L = calData && calData.lines[line]; if (!L) return;
-  const days = (L.days || []).filter(d => closed ? d.open : !d.open);
-  if (!days.length) return;
-  if (closed && !confirm('לסגור את כל הטופס? הלקוחות לא יוכלו להזמין באף יום.')) return;
-  const k = line + '-all';
-  const msgHe = closed ? (document.getElementById('close-he-' + k)?.value.trim() || '') : '';
-  const msgEn = closed ? (document.getElementById('close-en-' + k)?.value.trim() || '') : '';
-  try {
-    for (const d of days) {
-      const r = await api({ action: 'setDayClosed', line, date: d.date, closed: String(closed), msgHe, msgEn });
-      if (!r.success) throw new Error(r.error);
-    }
-    showToast(closed ? '🔒 כל הטופס נסגר להזמנות' : '✓ כל הימים נפתחו מחדש');
-  } catch (e) { showToast('שגיאה: ' + e.message, true); }
-  await loadCalendar();
-}
-function skipDay(line, date, label) {
-  if (!confirm(`לדלג על ${label}? הטופס יעבור ליום האפייה הבא.`)) return;
-  run({ action: 'setSkip', line, date, skip: 'true' }, '⏭️ היום סומן כדילוג');
-}
-function addSkip(line) {
-  const date = document.getElementById('skip-date-' + line).value;
-  const reason = document.getElementById('skip-reason-' + line).value.trim();
-  if (!date) { showToast('בחר תאריך', true); return; }
-  run({ action: 'setSkip', line, date, skip: 'true', reason }, '⏭️ נוסף יום דילוג');
-}
-function unskip(line, date) { run({ action: 'setSkip', line, date, skip: 'false' }, '✓ הדילוג בוטל'); }
-function setQty(line, date, product_id, val, oldVal, input) {
-  const max = parseInt(val, 10);
-  if (!(max >= 0)) { input.value = oldVal; return; }
-  run({ action: 'setQty', line, date, product_id, max: String(max) }, '✓ הכמות עודכנה');
-}
-function addProduct(line, date, tag) {
-  const product_id = document.getElementById(`add-${tag}-${line}`).value;
-  const max = document.getElementById(`addq-${tag}-${line}`).value;
-  run({ action: 'setQty', line, date, product_id, max }, '✓ המוצר נוסף לתפריט');
-}
-function removeProduct(line, date, product_id) {
-  run({ action: 'removeProduct', line, date, product_id }, '✓ המוצר הורד מהתפריט');
-}
-function setBlocked(line, date, product_id, blocked) {
-  run({ action: 'setBlocked', sheet: LINE_SHEETS[line], product_id, date, blocked: String(blocked) },
-    blocked ? '🔒 המוצר חסום להזמנה (נשאר גלוי ללקוחות)' : '✓ המוצר זמין להזמנה');
-}
-
-// ════════════════════════════════════════════════════════════
-// v12 — לקוחות לחזרה (Win-back)
-// ════════════════════════════════════════════════════════════
-let wbCustomers = [];
-let wbTemplates = null;
-let wbLang = 'he';
-const WB_TPL_KEY = 'lm_winback_templates';
-
-async function wbInit() {
-  if (wbTemplates) return;
-  try {
-    const saved = JSON.parse(localStorage.getItem(WB_TPL_KEY) || 'null');
-    if (saved && saved.he && saved.en) wbTemplates = saved;
-  } catch (e) {}
-  if (!wbTemplates) {
-    try { const d = await api({ action: 'winbackDefaults' }); if (d.success) wbTemplates = d.templates; } catch (e) {}
-  }
-  wbShowTemplate('he');
-  wbSearch();
-}
-function wbSaveTemplatesLocal() { try { localStorage.setItem(WB_TPL_KEY, JSON.stringify(wbTemplates)); } catch (e) {} }
-function wbShowTemplate(lang) {
-  if (!wbTemplates) return;
-  wbReadTemplate();
-  wbLang = lang;
-  document.querySelectorAll('.wb-lang').forEach(b => b.classList.toggle('act', b.dataset.lang === lang));
-  const subj = document.getElementById('wb-subject'), body = document.getElementById('wb-body');
-  subj.value = wbTemplates[lang].subject; body.value = wbTemplates[lang].body;
-  const dir = lang === 'he' ? 'rtl' : 'ltr'; subj.dir = dir; body.dir = dir;
-  wbPreview();
-}
-function wbReadTemplate() {
-  if (!wbTemplates) return;
-  const subj = document.getElementById('wb-subject'), body = document.getElementById('wb-body');
-  if (subj && subj.value !== undefined && subj.dataset.ready) { wbTemplates[wbLang].subject = subj.value; wbTemplates[wbLang].body = body.value; }
-  if (subj) subj.dataset.ready = '1';
-}
-function wbOnEdit() { wbReadTemplate(); wbSaveTemplatesLocal(); wbPreview(); }
-async function wbResetTemplate() {
-  try {
-    const d = await api({ action: 'winbackDefaults' });
-    if (d.success) { wbTemplates[wbLang] = d.templates[wbLang]; wbSaveTemplatesLocal(); document.getElementById('wb-subject').dataset.ready = ''; wbShowTemplate(wbLang); }
-  } catch (e) { showToast('שגיאת רשת', true); }
-}
-function wbPreview() {
-  const days = parseInt(document.getElementById('wb-exp').value, 10) || 14;
-  const d = new Date(); d.setDate(d.getDate() + days);
-  const exp = wbLang === 'en' ? d.toLocaleDateString('en-US', { month: 'short', day: 'numeric' }) : ('0' + d.getDate()).slice(-2) + '/' + ('0' + (d.getMonth() + 1)).slice(-2);
-  const first = wbLang === 'en' ? 'Dana' : 'דנה';
-  const txt = (document.getElementById('wb-body').value || '').replace(/\{name\}/g, first).replace(/\{code\}/g, 'BACK-DANA-4K7')
-    .replace(/\{expires\}/g, exp).replace(/\{link\}/g, 'kafriartisan.com');
-  const pv = document.getElementById('wb-preview'); pv.textContent = txt; pv.dir = wbLang === 'he' ? 'rtl' : 'ltr';
-}
-
-function wbPreset(days) { document.getElementById('wb-days').value = days; wbSearch(); }
-
-async function wbSearch() {
-  const box = document.getElementById('wb-list');
-  box.innerHTML = '<div class="cal-loading">מחפש לקוחות...</div>';
-  document.getElementById('wb-results').innerHTML = '';
-  try {
-    const d = await api({
-      action: 'winbackList',
-      minOrders: document.getElementById('wb-min').value,
-      inactiveDays: document.getElementById('wb-days').value,
-      cooldownDays: document.getElementById('wb-cool').value,
-      showContacted: String(document.getElementById('wb-showc').checked),
-    });
-    if (!d.success) { box.innerHTML = `<div class="cal-error">שגיאה: ${esc(d.error)}</div>`; return; }
-    wbCustomers = d.customers;
-    document.getElementById('wb-summary').innerHTML =
-      `נמצאו <b>${d.customers.length}</b> לקוחות מתוך ${d.totalCustomers}` +
-      (d.hiddenContacted ? ` · ${d.hiddenContacted} הוסתרו (קיבלו הודעה ב-${d.params.cooldownDays} הימים האחרונים)` : '') +
-      (d.emailQuota != null ? ` · מכסת מיילים להיום: ${d.emailQuota}` : '');
-    wbRender();
-  } catch (e) { box.innerHTML = '<div class="cal-error">שגיאת רשת. בדוק חיבור ונסה שוב.</div>'; }
-}
-
-function wbFmtDate(ymd) { const [y, m, d] = ymd.split('-'); return `${+d}/${+m}/${y.slice(2)}`; }
-
-function wbRender() {
-  const box = document.getElementById('wb-list');
-  if (!wbCustomers.length) { box.innerHTML = '<div class="cal-empty">אין לקוחות שעונים על החיפוש.</div>'; wbUpdateCount(); return; }
-  box.innerHTML = `<div class="wb-row wb-hdr">
-      <div><input type="checkbox" id="wb-all" onchange="wbSelectAll(this.checked)"></div>
-      <div class="col-h">לקוח</div><div class="col-h">הזמנות</div><div class="col-h">הזמנה אחרונה</div>
-      <div class="col-h">סה״כ</div><div class="col-h">מוצר אהוב</div><div></div></div>` +
-    wbCustomers.map((c, i) => `<div class="wb-row">
-      <div><input type="checkbox" class="wb-sel" data-i="${i}" onchange="wbUpdateCount()"></div>
-      <div><div class="pname">${esc(c.name)} <span class="wb-lang-tag">${c.lang === 'en' ? 'EN' : 'HE'}</span></div>
-        <div class="wb-sub"><span dir="ltr">${esc(c.phone)}</span>${c.email ? ' · ' + esc(c.email) : ' · <i>אין אימייל</i>'}</div>
-        ${c.lastContacted ? `<div class="wb-sub wb-warn">נשלחה הודעה ב-${wbFmtDate(c.lastContacted)}</div>` : ''}</div>
-      <div class="cal-num">${c.orders}</div>
-      <div class="cal-num">${wbFmtDate(c.lastDate)}<div class="wb-sub">לפני ${c.daysSince} ימים</div></div>
-      <div class="cal-num">$${c.total}</div>
-      <div class="wb-sub">${esc(c.favorite)}</div>
-      <div><button class="icon-btn" title="הסר מהרשימה לצמיתות (לא רוצה הודעות)" onclick="wbOptOut(${i})">הסר</button></div>
-    </div>`).join('');
-  wbUpdateCount();
-}
-function wbSelectAll(on) { document.querySelectorAll('.wb-sel').forEach(c => { c.checked = on; }); wbUpdateCount(); }
-function wbSelected() { return Array.from(document.querySelectorAll('.wb-sel:checked')).map(c => wbCustomers[+c.dataset.i]); }
-function wbUpdateCount() {
-  const n = wbSelected().length;
-  const btn = document.getElementById('wb-send');
-  btn.disabled = !n;
-  btn.textContent = n ? `🎟️ צור קופונים ושלח ל-${n} לקוחות` : 'בחר לקוחות מהרשימה';
-}
-async function wbOptOut(i) {
-  const c = wbCustomers[i];
-  if (!confirm(`להסיר את ${c.name} מהרשימה? הלקוח לא יופיע כאן יותר.`)) return;
-  try {
-    const r = await api({ action: 'winbackOptOut', customer_key: c.key, name: c.name, phone: c.phone, email: c.email });
-    if (r.success) { showToast('✓ הוסר מהרשימה'); wbCustomers.splice(i, 1); wbRender(); }
-    else showToast('שגיאה: ' + r.error, true);
-  } catch (e) { showToast('שגיאת רשת', true); }
-}
-
-async function wbSend() {
-  const sel = wbSelected();
-  if (!sel.length) return;
-  wbReadTemplate(); wbSaveTemplatesLocal();
-  const sendEmail = document.getElementById('wb-email').checked;
-  const withEmail = sel.filter(c => c.email).length;
-  if (!confirm(`ליצור ${sel.length} קופונים אישיים${sendEmail ? ` ולשלוח ${withEmail} מיילים` : ''}?`)) return;
-  const btn = document.getElementById('wb-send');
-  btn.disabled = true; btn.textContent = 'שולח...';
-  try {
-    const res = await fetch(SCRIPT_URL, { method: 'POST', body: JSON.stringify({
-      action: 'winbackSend', key: adminKey, sendEmail,
-      expiresDays: parseInt(document.getElementById('wb-exp').value, 10) || 14,
-      templates: wbTemplates, customers: sel,
-    }) });
-    const d = await res.json();
-    if (!d.success) { showToast('שגיאה: ' + d.error, true); wbUpdateCount(); return; }
-    wbShowResults(d.results);
-    showToast(`✓ נוצרו ${d.results.length} קופונים`);
-    wbCustomers = wbCustomers.filter(c => !sel.includes(c));
-    wbRender();
-  } catch (e) { showToast('שגיאת רשת — בדוק בגיליון WinBack מה נשלח לפני שמנסים שוב', true); wbUpdateCount(); }
-}
-
-function wbShowResults(results) {
-  const box = document.getElementById('wb-results');
-  box.innerHTML = `<div class="section-title" style="margin-top:6px;">✅ נשלח — עכשיו אפשר לשלוח גם הודעה</div>
-    <p class="cal-hint" style="margin-bottom:8px;">לחיצה על "SMS" או "WhatsApp" פותחת את ההודעה מוכנה בטלפון/במחשב — רק ללחוץ שלח.</p>` +
-    results.map((r, i) => `<div class="wb-res">
-      <div><div class="pname">${esc(r.name)}</div>
-        <div class="wb-sub"><b dir="ltr">${esc(r.code)}</b> · בתוקף עד ${wbFmtDate(r.expires)} ·
-        ${r.emailed ? '📧 מייל נשלח' : (r.emailError ? '⚠️ המייל נכשל' : 'אין אימייל')}</div></div>
-      <div class="cal-actions">
-        ${r.phone ? `<a class="open-btn" href="sms:${r.phone}?&body=${encodeURIComponent(r.text)}">💬 SMS</a>
-        <a class="open-btn" target="_blank" rel="noopener" href="https://wa.me/${r.phone.replace('+', '')}?text=${encodeURIComponent(r.text)}">WhatsApp</a>` : ''}
-        <button class="skip-btn" onclick="wbCopy(${i})">העתק</button>
-      </div></div>`).join('');
-  box._results = results;
-  box.scrollIntoView({ behavior: 'smooth' });
-}
-function wbCopy(i) {
-  const r = document.getElementById('wb-results')._results[i];
-  try { navigator.clipboard.writeText(r.text); showToast('✓ ההודעה הועתקה'); } catch (e) { prompt('העתק:', r.text); }
-}
-
-// ════════════════════════════════════════════════════════════
-// v13 — הודעה לכל הלקוחות (Announcement)
-// ════════════════════════════════════════════════════════════
-let annInfo = null, annTpl = null, annLang = 'he';
-const ANN_KEY = 'lm_announce_tpl_';
-async function annInit(force) {
-  const box = document.getElementById('ann-stats');
-  box.innerHTML = '<div class="cal-loading">טוען...</div>';
-  try {
-    const d = await api({ action: 'annInfo' });
-    if (!d.success) { box.innerHTML = `<div class="cal-error">שגיאה: ${esc(d.error)}</div>`; return; }
-    annInfo = d;
-    if (!annTpl || force) {
-      try { annTpl = JSON.parse(localStorage.getItem(ANN_KEY + d.campaign) || 'null'); } catch (e) {}
-      if (!annTpl) annTpl = JSON.parse(JSON.stringify({ he: d.defaults.he, en: d.defaults.en }));
-      annShow(annLang);
-      const t = document.getElementById('ann-test');
-      if (!t.value) t.value = localStorage.getItem('lm_ann_test') || d.ownerEmail || '';
-    }
-    box.innerHTML = `
-      <div class="ann-stat"><b>${d.eligible}</b><span>יקבלו את ההודעה</span></div>
-      <div class="ann-stat"><b>${d.he}</b><span>בעברית</span></div>
-      <div class="ann-stat"><b>${d.en}</b><span>באנגלית</span></div>
-      <div class="ann-stat"><b>${d.alreadySent}</b><span>כבר נשלח</span></div>
-      <div class="ann-stat"><b>${d.optedOut}</b><span>ביקשו הסרה</span></div>
-      <div class="ann-stat"><b>${d.totalCustomers - d.withEmail}</b><span>בלי אימייל</span></div>`;
-    document.getElementById('ann-quota').textContent = d.emailQuota == null ? '' :
-      `מכסת מיילים שנשארה היום: ${d.emailQuota}. ${d.eligible > Math.min(95, d.emailQuota - 2) ? 'לא כולם ייכנסו היום — אפשר ללחוץ שוב מחר, ולא יישלח פעמיים לאותו לקוח.' : ''}`;
-    const btn = document.getElementById('ann-send');
-    btn.disabled = !d.eligible; btn.textContent = d.eligible ? `📣 שלח לכל ${d.eligible} הלקוחות` : 'אין למי לשלוח';
-  } catch (e) { box.innerHTML = '<div class="cal-error">שגיאת רשת</div>'; }
-}
-function annRead() {
-  if (!annTpl) return;
-  annTpl[annLang] = { subject: document.getElementById('ann-subject').value, body: document.getElementById('ann-body').value, link: document.getElementById('ann-link').value };
-  try { localStorage.setItem(ANN_KEY + annInfo.campaign, JSON.stringify(annTpl)); } catch (e) {}
-}
-function annShow(lang) {
-  if (document.getElementById('ann-subject').dataset.ready) annRead();
-  annLang = lang;
-  document.querySelectorAll('.ann-lang').forEach(b => b.classList.toggle('act', b.dataset.lang === lang));
-  const dir = lang === 'he' ? 'rtl' : 'ltr';
-  ['ann-subject', 'ann-body'].forEach(id => { const el = document.getElementById(id); el.value = annTpl[lang][id === 'ann-subject' ? 'subject' : 'body']; el.dir = dir; el.dataset.ready = '1'; });
-  document.getElementById('ann-link').value = annTpl[lang].link;
-  annPreview();
-}
-function annOnEdit() { annRead(); annPreview(); }
-function annReset() {
-  if (!annInfo) return;
-  annTpl[annLang] = JSON.parse(JSON.stringify(annInfo.defaults[annLang]));
-  try { localStorage.setItem(ANN_KEY + annInfo.campaign, JSON.stringify(annTpl)); } catch (e) {}
-  document.getElementById('ann-subject').dataset.ready = ''; annShow(annLang);
-}
-function annPreview() {
-  const t = annTpl[annLang];
-  const name = annLang === 'en' ? 'Dana' : 'דנה';
-  const body = (t.body || '').replace(/\{name\}/g, name).replace(/\{link\}/g, t.link);
-  const foot = annLang === 'en' ? '\n\nDon\'t want these emails? Reply "remove".' : '\n\nלא רוצים לקבל הודעות כאלה? השיבו "הסר".';
-  const pv = document.getElementById('ann-preview');
-  pv.textContent = (annLang === 'en' ? 'Subject: ' : 'נושא: ') + t.subject + '\n\n' + body + foot;
-  pv.dir = annLang === 'he' ? 'rtl' : 'ltr';
-}
-async function annPost(extra) {
-  annRead();
-  const res = await fetch(SCRIPT_URL, { method: 'POST', body: JSON.stringify(Object.assign({ action: 'announceSend', key: adminKey, campaign: annInfo.campaign, templates: annTpl }, extra)) });
-  return res.json();
-}
-async function annTest() {
-  const to = document.getElementById('ann-test').value.trim();
-  if (!/@/.test(to)) { showToast('הכנס אימייל לבדיקה', true); return; }
-  try { localStorage.setItem('lm_ann_test', to); } catch (e) {}
-  const btn = document.getElementById('ann-test-btn'); btn.disabled = true;
-  try {
-    const r = await annPost({ test: true, testEmail: to });
-    if (r.success) { showToast('✓ נשלחו 2 מיילים לבדיקה (עברית + אנגלית) ל-' + r.to); annTested = true; }
-    else showToast('שגיאה: ' + r.error, true);
-  } catch (e) { showToast('שגיאת רשת', true); }
-  btn.disabled = false;
-}
-let annTested = false;
-async function annSend() {
-  if (!annInfo || !annInfo.eligible) return;
-  if (!annTested && !confirm('עוד לא שלחת לעצמך מייל בדיקה. להמשיך בכל זאת?')) return;
-  if (!confirm(`לשלוח את ההודעה ל-${annInfo.eligible} לקוחות עכשיו?\nאי אפשר לבטל אחרי השליחה.`)) return;
-  const btn = document.getElementById('ann-send'); btn.disabled = true; btn.textContent = 'שולח... (זה יכול לקחת דקה-שתיים)';
-  const out = document.getElementById('ann-results');
-  try {
-    const r = await annPost({ test: false });
-    if (!r.success) { out.innerHTML = `<div class="cal-error">שגיאה: ${esc(r.error)}</div>`; }
-    else {
-      out.innerHTML = `<div class="ann-done">✓ נשלחו ${r.sent} מיילים.` +
-        (r.failed.length ? ` ${r.failed.length} נכשלו: ${r.failed.map(f => esc(f.email)).join(', ')}.` : '') +
-        (r.remaining > 0 ? `<br>נשארו ${r.remaining} לקוחות — המכסה היומית של Gmail נגמרה. לחץ שוב מחר כדי להשלים.` : '<br>כל הלקוחות קיבלו את ההודעה.') + '</div>';
-    }
-  } catch (e) { out.innerHTML = '<div class="cal-error">שגיאת רשת — ייתכן שחלק נשלחו. רענן כדי לראות כמה נשארו.</div>'; }
-  annInit();
-}
-
+// ── KEYBOARD ──
+document.addEventListener('keydown', e => {
+  if ((e.ctrlKey||e.metaKey) && e.key==='s') { e.preventDefault(); saveAll(); }
+});
 </script>
 </body>
 </html>
