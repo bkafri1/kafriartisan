@@ -179,7 +179,7 @@ body{background:var(--cream);font-family:'Frank Ruhl Libre',serif;color:var(--tx
     <div class="rg">
       <label class="ro sel" onclick="selDelivery(this,'pickup')">
         <input type="radio" name="delivery" value="pickup" checked>
-        <div class="rl">🏠 נבוא לקחת<div class="sub">68 Cortland Pl, Tenafly, NJ — נא להחנות ברחוב</div></div>
+        <div class="rl">🏠 נבוא לקחת<div class="sub"><bdi dir="ltr">Healthway Natural Foods, 35 Riveredge Rd, Tenafly, NJ 07670</bdi> — 16:00–18:00 ביום האפייה, או למחרת ב-10:00</div></div>
       </label>
       <label class="ro" id="delivery-option" onclick="selDelivery(this,'delivery')">
         <input type="radio" name="delivery" value="delivery">
@@ -678,18 +678,18 @@ function finishThankYou(data, total, email) {
   const lines = IS_HE ? [
     'ההזמנה התקבלה ואושרה! אין צורך לחכות לאישור נוסף.',
     day ? `📅 יום האפייה: ${day}` : '',
-    isDelivery ? '🚚 המשלוח יגיע אליכם ביום האפייה בין 16:00–18:00.' : '🏠 איסוף ביום האפייה בין 16:00–18:00 · 68 Cortlandt Pl, Tenafly, NJ',
+    isDelivery ? '🚚 המשלוח יגיע אליכם ביום האפייה בין 16:00–18:00.' : '🏠 איסוף ביום האפייה בין 16:00–18:00, או למחרת ב-10:00 · Healthway Natural Foods, 35 Riveredge Rd, Tenafly, NJ 07670',
     email ? `📧 אישור הזמנה נשלח למייל ${email}` : '',
   ] : [
     'Your order is received and confirmed! No need to wait for anything else.',
     day ? `📅 Bake day: ${day}` : '',
-    isDelivery ? '🚚 Your delivery will arrive on the bake day between 4:00–6:00 PM.' : '🏠 Pickup on the bake day between 4:00–6:00 PM · 68 Cortlandt Pl, Tenafly, NJ',
+    isDelivery ? '🚚 Your delivery will arrive on the bake day between 4:00–6:00 PM.' : '🏠 Pickup on the bake day between 4:00–6:00 PM, or 10:00 AM the next day · Healthway Natural Foods, 35 Riveredge Rd, Tenafly, NJ 07670',
     email ? `📧 A confirmation email is on its way to ${email}` : '',
   ];
   const sub = document.getElementById('ty-sub');
   if (sub) {
     sub.innerHTML = lines.filter(Boolean).map(l => l.replace(/[&<>]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]))).join('<br>')
-      .replace(/(68 Cortlandt Pl, Tenafly, NJ|[^\s<>]+@[^\s<>]+)/g, '<bdi dir="ltr">$1</bdi>');
+      .replace(/(Healthway Natural Foods, 35 Riveredge Rd, Tenafly, NJ 07670|[^\s<>]+@[^\s<>]+)/g, '<bdi dir="ltr">$1</bdi>');
     sub.style.lineHeight = '1.9';
   }
   // תשלום — סכום + לינק ל-Venmo, לשלם כבר עכשיו
